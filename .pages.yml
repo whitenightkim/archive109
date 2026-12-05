@@ -65,6 +65,15 @@ content:
           - name: image
             label: 사진
             type: image
+          - name: layout
+            label: 배치
+            type: select
+            default: full
+            description: "'나란히'로 정한 사진이 연달아 두 장 있으면 한 줄에 나란히 놓여요. 세로 사진에 좋아요."
+            options:
+              values:
+                - { value: full, label: "크게 한 장" }
+                - { value: half, label: "나란히 (두 장씩)" }
           - name: caption
             label: 캡션
             type: string
