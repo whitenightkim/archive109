@@ -85,3 +85,39 @@ content:
       - name: text_en
         label: 글 (영어)
         type: text
+      - name: blocks
+        label: 이어지는 기록 (사진 + 글)
+        type: object
+        description: "위의 글 아래에 '사진 → 글' 묶음을 계속 이어 붙여요. 일지처럼 날짜별로 쌓을 때 쓰세요. 묶음마다 사진이 먼저, 그 아래 한글 글, 영어 글 순서로 나와요."
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{index}. {fields.text_ko}'
+        fields:
+          - name: images
+            label: 사진
+            type: object
+            list:
+              collapsible: true
+            fields:
+              - name: image
+                label: 사진
+                type: image
+              - name: layout
+                label: 배치
+                type: select
+                default: full
+                options:
+                  values:
+                    - { value: full, label: "크게 한 장" }
+                    - { value: half, label: "나란히 (두 장씩)" }
+              - name: caption
+                label: 캡션
+                type: string
+          - name: text_ko
+            label: 글 (한글)
+            type: text
+            description: "문단 사이는 한 줄을 비워주세요."
+          - name: text_en
+            label: 글 (영어)
+            type: text
