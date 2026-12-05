@@ -142,17 +142,18 @@
     "hidden": false,
     "content": [
       {
-        "caption": "콧노래 산책 Humming Walk, 2020",
-        "_block": "photo"
+        "url": "https://vimeo.com/507432707?fl=ip&fe=ec",
+        "_block": "video"
+      },
+      {
+        "url": "https://vimeo.com/507426662",
+        "_block": "video"
       },
       {
         "text_ko": "COVID-19 이후 단절된 일상 속에서 자신도 모르게 흥얼거리던 콧노래가 내게 주는 위로에서 콧노래 수집이 시작되었다. 만나지 못하는 다른 사람들의 콧노래와 콧노래와 함께 담긴 일상이 궁금했다. 단순히 녹음을 요청한 것이 아니라 물물교환 혹은 대가를 주고 받는 방식으로 콧노래를 수집했다.\n\n깃발에 콧노래를 담아 사람들과 같이 산책을 떠난다. 사람들은 깃발을 하나 혹은 두개를 들고 걷는다. 혼자서 사적이고 내밀한 개인의 소리(콧노래)에 귀를 기울이기도 하고, 소리를 서로 주고 받기도 하고, 소리가 모였다가 흩어지고 멀어지기도 한다. 참여자들은 자신의 발걸음의 속도로 깃발에 담긴 콧노래의 시공간을 느끼고 깃발을 흔들거나 깃발을 몸에 가까이 하거나 멀리하면서 소리의 변화를 즐긴다.\n\n‘듣는다’라는 감각을 사적인 동시에 공통적으로 만들어 어떻게 공감각의 순간으로 만들 수 있을까?",
         "text_en": "After COVID-19, I found comfort in the little hums I would unconsciously sing to myself during my isolated daily life. That was where my collection of hums began. I became curious about the hums of others—people I could no longer meet—and the everyday stories carried within them. Instead of simply asking for recordings, I collected hums through exchanges—bartering small objects or giving something in return.\n\nWith the hums embedded in flags, we go for a walk together. Participants hold one or two flags as they walk, listening closely to these private and intimate personal sounds. The hums are sometimes shared, gathered, dispersed, or carried far away. Each person experiences the time and space of the humming stored in the flags at their own walking pace—waving the flag, bringing it close to their body, or extending it outward to feel the subtle shifts in sound.\n\nHow can the act of ‘listening’—both deeply private and inherently shared—become a moment of synesthetic connection?",
         "align": "left",
         "_block": "text"
-      },
-      {
-        "_block": "photo"
       }
     ]
   },
