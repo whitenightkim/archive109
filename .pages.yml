@@ -55,69 +55,52 @@ content:
         type: boolean
         default: false
         description: "켜면 사이트에 보이지 않아요. 준비 중인 작업에 쓰세요."
-      - name: images
-        label: 사진
-        type: object
-        description: "첫 번째 사진이 제목 아래에 크게 나오고, 나머지는 글 아래에 이어져요. 사진이 비어 있는 칸은 사이트에 나오지 않아요."
-        list:
-          collapsible: true
-        fields:
-          - name: image
+      - name: content
+        label: 내용 (사진과 글을 원하는 순서대로)
+        type: block
+        list: true
+        description: "+ 버튼으로 '사진', '사진 두 장', '글'을 추가하고, 위아래로 옮겨서 순서를 정해요. 위에서 아래로 보이는 순서 그대로 사이트에 나와요."
+        blocks:
+          - name: photo
             label: 사진
-            type: image
-          - name: layout
-            label: 배치
-            type: select
-            default: full
-            description: "'나란히'로 정한 사진이 연달아 두 장 있으면 한 줄에 나란히 놓여요. 세로 사진에 좋아요."
-            options:
-              values:
-                - { value: full, label: "크게 한 장" }
-                - { value: half, label: "나란히 (두 장씩)" }
-          - name: caption
-            label: 캡션
-            type: string
-            description: "제목, 재료, 크기, 연도, 장소"
-      - name: text_ko
-        label: 글 (한글)
-        type: text
-        description: "문단 사이는 한 줄을 비워주세요."
-      - name: text_en
-        label: 글 (영어)
-        type: text
-      - name: blocks
-        label: 이어지는 기록 (사진 + 글)
-        type: object
-        description: "위의 글 아래에 '사진 → 글' 묶음을 계속 이어 붙여요. 일지처럼 날짜별로 쌓을 때 쓰세요. 묶음마다 사진이 먼저, 그 아래 한글 글, 영어 글 순서로 나와요."
-        list:
-          collapsible:
-            collapsed: true
-            summary: '{index}. {fields.text_ko}'
-        fields:
-          - name: images
-            label: 사진
-            type: object
-            list:
-              collapsible: true
             fields:
               - name: image
                 label: 사진
                 type: image
-              - name: layout
-                label: 배치
-                type: select
-                default: full
-                options:
-                  values:
-                    - { value: full, label: "크게 한 장" }
-                    - { value: half, label: "나란히 (두 장씩)" }
               - name: caption
                 label: 캡션
                 type: string
-          - name: text_ko
-            label: 글 (한글)
-            type: text
-            description: "문단 사이는 한 줄을 비워주세요."
-          - name: text_en
-            label: 글 (영어)
-            type: text
+                description: "제목, 재료, 크기, 연도, 장소"
+          - name: photos
+            label: 사진 두 장 (나란히)
+            fields:
+              - name: image_1
+                label: 왼쪽 사진
+                type: image
+              - name: caption_1
+                label: 왼쪽 캡션
+                type: string
+              - name: image_2
+                label: 오른쪽 사진
+                type: image
+              - name: caption_2
+                label: 오른쪽 캡션
+                type: string
+          - name: text
+            label: 글
+            fields:
+              - name: text_ko
+                label: 글 (한글)
+                type: text
+                description: "문단 사이는 한 줄을 비워주세요."
+              - name: text_en
+                label: 글 (영어)
+                type: text
+              - name: align
+                label: 정렬
+                type: select
+                default: left
+                options:
+                  values:
+                    - { value: left, label: "왼쪽" }
+                    - { value: right, label: "오른쪽 (발췌 표시 등)" }
