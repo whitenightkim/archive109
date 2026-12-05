@@ -69,6 +69,9 @@ body.on-page #bg, body.on-page .side{display:none}
 .page figure img{display:block; width:100%; height:auto}
 .page .block{margin-top:72px}
 .page .block > figure:first-child, .page .block > .pair:first-child{margin-top:0}
+.page .flow > .text{margin-top:36px}
+.page .flow > .text.en{margin-top:20px}
+.page .text.right{text-align:right; margin-left:auto}
 .page .pair{display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:36px; align-items:start}
 .page .pair figure{margin:0}
 .page figcaption{margin-top:8px; font-size:12px; line-height:1.5; opacity:.75}
@@ -190,10 +193,38 @@ body.on-page #bg, body.on-page .side{display:none}
   }
   function siblings(f){ return f.parent ? f.parent.children : MENU.filter(m => !m.divider && !m.children && m.w.group === f.item.w.group); }
 
-  function page(f){
-    const it = f.item, w = it.w;
+  // 사진 한 장
+  const one = (img, cap) => img ? fig({image:img, caption:cap}) : '';
+  // 내용 블록을 순서대로 그리기
+  function renderContent(list){
+    return (list||[]).map(c => {
+      if(!c) return '';
+      const t = c._block || c.type;
+      if(t === 'photo') return one(c.image, c.caption);
+      if(t === 'photos'){
+        const a = one(c.image_1, c.caption_1), b = one(c.image_2, c.caption_2);
+        return a && b ? `<div class="pair">${a}${b}</div>` : (a || b);
+      }
+      if(t === 'text'){
+        const al = c.align === 'right' ? ' right' : '';
+        return (c.text_ko ? `<div class="text ko${al}" lang="ko">${paras(c.text_ko)}</div>` : '')
+             + (c.text_en ? `<div class="text en${al}" lang="en">${paras(c.text_en)}</div>` : '');
+      }
+      return '';
+    }).join('');
+  }
+  // 예전 방식(사진 목록 + 글)으로 저장된 작업도 보여주기
+  function legacy(w){
     const imgs = (w.images||[]).filter(m => m && m.image);
     const bl = blocks(imgs);
+    return (bl[0]||'')
+      + (w.text_ko ? `<div class="text ko" lang="ko">${paras(w.text_ko)}</div>` : '')
+      + (w.text_en ? `<div class="text en" lang="en">${paras(w.text_en)}</div>` : '')
+      + bl.slice(1).join('');
+  }
+
+  function page(f){
+    const it = f.item, w = it.w;
     const sib = siblings(f), k = sib.findIndex(x => x.id === it.id);
     const link = (x, cls, l, r) => x ? `<a class="${cls}" href="#/${x.id}">${l}${esc(x.ko)}${r}${x.en&&x.en!==x.ko?`<span class="en">${esc(x.en)}</span>`:''}</a>` : '';
     return `<article class="page">
@@ -202,16 +233,7 @@ body.on-page #bg, body.on-page .side{display:none}
       <h1>${esc(it.ko)}</h1>
       ${it.en && it.en!==it.ko ? `<div class="en-title">${esc(it.en)}</div>` : ''}
       ${w.year ? `<div class="year">${esc(w.year)}</div>` : ''}
-      ${bl[0] || ''}
-      ${w.text_ko ? `<div class="text ko" lang="ko">${paras(w.text_ko)}</div>` : ''}
-      ${w.text_en ? `<div class="text en" lang="en">${paras(w.text_en)}</div>` : ''}
-      ${bl.slice(1).join('')}
-      ${(w.blocks||[]).map(k => {
-        const bi = blocks((k.images||[]).filter(m => m && m.image));
-        return `<section class="block">${bi.join('')}
-          ${k.text_ko ? `<div class="text ko" lang="ko">${paras(k.text_ko)}</div>` : ''}
-          ${k.text_en ? `<div class="text en" lang="en">${paras(k.text_en)}</div>` : ''}</section>`;
-      }).join('')}
+      <div class="flow">${Array.isArray(w.content) ? renderContent(w.content) : legacy(w)}</div>
       <nav class="pager" aria-label="이전·다음 작업">${link(sib[k-1],'prev','← ','')}${link(sib[k+1],'next','',' →')}</nav>
     </article>`;
   }
