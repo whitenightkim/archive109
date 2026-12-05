@@ -205,6 +205,31 @@
     "hidden": false,
     "content": [
       {
+        "image": "/images/img20211209_16345495.jpg",
+        "_block": "photo"
+      },
+      {
+        "image_1": "/images/img20211209_16485211.jpg",
+        "image_2": "/images/img20211209_17242248.jpg",
+        "_block": "photos"
+      },
+      {
+        "image_1": "/images/img20211209_17225183.jpg",
+        "image_2": "/images/img20211209_17250406.jpg",
+        "_block": "photos"
+      },
+      {
+        "image_1": "/images/img20211209_17352176.jpg",
+        "image_2": "/images/img20211209_17233108.jpg",
+        "_block": "photos"
+      },
+      {
+        "image_1": "/images/img20211209_17194047.jpg",
+        "image_2": "/images/img20211209_17385208.jpg",
+        "_block": "photos"
+      },
+      {
+        "image": "/images/2024-09-24 21.51.49.jpg",
         "_block": "photo"
       },
       {
@@ -212,9 +237,6 @@
         "text_en": "I documented the collected humming in the form of a graphic score.",
         "align": "left",
         "_block": "text"
-      },
-      {
-        "_block": "photo"
       }
     ]
   },
