@@ -8,30 +8,33 @@
     "folder_en": "Ecology of Entanglement",
     "year": "2024–",
     "hidden": false,
-    "images": [
+    "content": [
       {
-        "image": "/images/12월-3저용량.jpg",
-        "layout": "half"
+        "_block": "photos",
+        "image_1": "/images/12월-3저용량.jpg",
+        "caption_1": "",
+        "image_2": "/images/12월-7저용량.jpg",
+        "caption_2": ""
       },
       {
-        "image": "/images/12월-7저용량.jpg",
-        "layout": "half"
+        "_block": "text",
+        "text_ko": "2024년 12월부터 황색망사점균의 움직임을 관찰하며 쌓아온 기록을 바탕으로, 일상 속에서 경험해온 연대와 얽힘의 흔적들을 함께 기록했다. 점균은 중심 없이 주변 환경에 반응하며 끊임없이 형태를 변형해 나간다. 나는 점균의 이동과 변화의 리듬을 따라가며, 장애 커뮤니티에서의 돌봄 관계, 눈이 보이지 않는 고양이와의 동거, 거리에서 마주친 다양한 연대와 관계망이 서로에게 어떤 영향을 주고받았는지를 지속적으로 살펴보았다.\n\n이 기록은 점균의 리듬과 나의 관계적 리듬이 맞닿고 교차하는 순간들을 담고 있다.",
+        "text_en": "Drawing from the records I have accumulated since December 2024 while observing the movements of Physarum polycephalum, I documented traces of solidarity and entanglement that I encountered in my daily life. The slime mold, lacking a central axis, continuously alters its form in response to its surrounding environment. Following the rhythms of its movement and transformation, I have been examining how relationships of care within disability communities, my life with a blind cat, and the networks of solidarity encountered in public spaces influence and respond to one another.\n\nThis record captures the moments in which the rhythms of the slime mold and my own relational rhythms meet and intersect.",
+        "align": "left"
       },
       {
-        "image": "/images/12월-4저용량.jpg",
-        "layout": "half"
+        "_block": "photos",
+        "image_1": "/images/12월-4저용량.jpg",
+        "caption_1": "",
+        "image_2": "/images/12월-5저용량.jpg",
+        "caption_2": ""
       },
       {
-        "image": "/images/12월-5저용량.jpg",
-        "layout": "half"
-      },
-      {
+        "_block": "photo",
         "image": "/images/2025.05.04.png",
-        "layout": "full"
+        "caption": ""
       }
-    ],
-    "text_ko": "2024년 12월부터 황색망사점균의 움직임을 관찰하며 쌓아온 기록을 바탕으로, 일상 속에서 경험해온 연대와 얽힘의 흔적들을 함께 기록했다. 점균은 중심 없이 주변 환경에 반응하며 끊임없이 형태를 변형해 나간다. 나는 점균의 이동과 변화의 리듬을 따라가며, 장애 커뮤니티에서의 돌봄 관계, 눈이 보이지 않는 고양이와의 동거, 거리에서 마주친 다양한 연대와 관계망이 서로에게 어떤 영향을 주고받았는지를 지속적으로 살펴보았다.\n\n이 기록은 점균의 리듬과 나의 관계적 리듬이 맞닿고 교차하는 순간들을 담고 있다.\n",
-    "text_en": "Drawing from the records I have accumulated since December 2024 while observing the movements of Physarum polycephalum, I documented traces of solidarity and entanglement that I encountered in my daily life. The slime mold, lacking a central axis, continuously alters its form in response to its surrounding environment. Following the rhythms of its movement and transformation, I have been examining how relationships of care within disability communities, my life with a blind cat, and the networks of solidarity encountered in public spaces influence and respond to one another.\n\nThis record captures the moments in which the rhythms of the slime mold and my own relational rhythms meet and intersect.\n"
+    ]
   },
   {
     "title_ko": "연루의 그래픽 스코어",
@@ -42,22 +45,29 @@
     "folder_en": "Ecology of Entanglement",
     "year": "2025",
     "hidden": false,
-    "images": [
+    "content": [
       {
-        "layout": "full",
+        "_block": "photo",
+        "image": "",
         "caption": "21일간의 황색망사점균의 리듬을 시각화한 그래픽 스코어, 종이에 과슈, 펜, 636 × 469 mm, 2025"
       },
       {
-        "layout": "full",
+        "_block": "text",
+        "text_ko": "황색망사점균(Physarum polycephalum)은 9cm 페트리 접시 안에서 약 21일간 살아간다.\n\n점균의 생애는 시작, 번짐, 확장, 감염, 소멸 그리고 다시 배양으로 이어지는 순환 구조를 가진다. 나는 이 주기를 관찰하며 점균의 움직임을 음악적 리듬과 기호로 번역해 그래픽 스코어(graphic score)로 기록했다. 초기에는 점의 진동과 선의 농도로 미세한 리듬이 형성되고, 확산기에는 곡선과 분지들이 반복 확장되며 박자와 속도의 패턴을 만든다. 감염과 소멸의 시기에는 리듬이 느려지고 여백이 늘어난다. 다음 접시의 첫 흔적으로 이어지는 순환의 박자가 시작된다. 이 스코어는 점균의 생태적 리듬을 시각화한 악보로, 삶과 죽음, 확산과 침묵의 시간을 하나의 리듬 구조로 드러낸다.",
+        "text_en": "Physarum polycephalum lives for approximately 21 days inside a 9 cm Petri dish.\n\nIts life cycle follows a circular progression of emergence, spread, expansion, infection, decline, and cultivation anew. By observing this cycle, I translated the organism’s movements into musical rhythms and symbols, recording them as a graphic score.\n\nIn its early stage, subtle vibrations of dots and variations in line density form delicate rhythms. During the phase of expansion, recurring curves and branching structures create patterns of tempo and movement. In periods of infection and decay, the rhythm slows and the spaces between marks widen. The cycle begins again with the first trace in the next dish, marking the downbeat of a new measure.\n\nThis score visualizes the ecological rhythms of the slime mold—revealing its cycles of life and death, expansion and stillness—as a single rhythmic structure.",
+        "align": "left"
+      },
+      {
+        "_block": "photo",
+        "image": "",
         "caption": "점균 스코어 Slime Mold Graphic Score, 2025"
       },
       {
-        "layout": "full",
+        "_block": "photo",
+        "image": "",
         "caption": "곰팡이 스코어 Fungal Graphic Score, 2025"
       }
-    ],
-    "text_ko": "황색망사점균(Physarum polycephalum)은 9cm 페트리 접시 안에서 약 21일간 살아간다.\n\n점균의 생애는 시작, 번짐, 확장, 감염, 소멸 그리고 다시 배양으로 이어지는 순환 구조를 가진다. 나는 이 주기를 관찰하며 점균의 움직임을 음악적 리듬과 기호로 번역해 그래픽 스코어(graphic score)로 기록했다. 초기에는 점의 진동과 선의 농도로 미세한 리듬이 형성되고, 확산기에는 곡선과 분지들이 반복 확장되며 박자와 속도의 패턴을 만든다. 감염과 소멸의 시기에는 리듬이 느려지고 여백이 늘어난다. 다음 접시의 첫 흔적으로 이어지는 순환의 박자가 시작된다. 이 스코어는 점균의 생태적 리듬을 시각화한 악보로, 삶과 죽음, 확산과 침묵의 시간을 하나의 리듬 구조로 드러낸다.",
-    "text_en": "Physarum polycephalum lives for approximately 21 days inside a 9 cm Petri dish.\n\nIts life cycle follows a circular progression of emergence, spread, expansion, infection, decline, and cultivation anew. By observing this cycle, I translated the organism’s movements into musical rhythms and symbols, recording them as a graphic score.\n\nIn its early stage, subtle vibrations of dots and variations in line density form delicate rhythms. During the phase of expansion, recurring curves and branching structures create patterns of tempo and movement. In periods of infection and decay, the rhythm slows and the spaces between marks widen. The cycle begins again with the first trace in the next dish, marking the downbeat of a new measure.\n\nThis score visualizes the ecological rhythms of the slime mold—revealing its cycles of life and death, expansion and stillness—as a single rhythmic structure."
+    ]
   },
   {
     "title_ko": "엉킴의 감각, 연루의 과정들 오픈스튜디오",
@@ -67,16 +77,24 @@
     "folder_ko": "연루의 생태계",
     "folder_en": "Ecology of Entanglement",
     "hidden": false,
-    "images": [
+    "content": [
       {
-        "layout": "full"
+        "_block": "photo",
+        "image": "",
+        "caption": ""
       },
       {
-        "layout": "full"
+        "_block": "text",
+        "text_ko": "‘눈이 없는 고양이, 소리’는 자신의 몸통을 벽과 사물에 가만히 밀착시키며 공간을 탐색한다.\n\n몸을 살며시 벽에 스치고 나아가다, 모서리에 다다르면 얼굴과 턱 사이를 부비며 자신의 냄새를 남긴다. 그리고 다시, 몸을 벽면에 가볍게 쓸며 앞으로 나아간다. ‘눈이 없는 고양이, 소리’는 마찰의 감각, 몸의 강도, 자신이 남긴 냄새의 흔적을 통해 공간을 이해한다. 함께 살아온 시간동안, 나는 종종 생각한다. 소리는 나를 공간으로 감각하고 있는 건 아닐까? 소리는 공간을 감각하듯이 몸의 사이사이의 틈에 스며들고 공간의 굴곡을 따라 흘러 들어간다.\n\n— ‘서로에게 공간이 된다는 것’ 노트 중",
+        "text_en": "“Sori,” the blind cat, explores space by quietly pressing her body against walls and objects.\n\nShe glides along the surface, brushing her body softly against the wall, and when she reaches a corner, she rubs her face and jaw to leave her scent behind. Then, once again, she gently sweeps her body along the wall and moves forward.\n\n“Sori” understands space through the sensation of friction, the strength of her body, and the traces of scent she leaves as she moves. In the time we have lived together, I often find myself wondering: Is Sori sensing me as part of the space?",
+        "align": "left"
+      },
+      {
+        "_block": "photo",
+        "image": "",
+        "caption": ""
       }
-    ],
-    "text_ko": "‘눈이 없는 고양이, 소리’는 자신의 몸통을 벽과 사물에 가만히 밀착시키며 공간을 탐색한다.\n\n몸을 살며시 벽에 스치고 나아가다, 모서리에 다다르면 얼굴과 턱 사이를 부비며 자신의 냄새를 남긴다. 그리고 다시, 몸을 벽면에 가볍게 쓸며 앞으로 나아간다. ‘눈이 없는 고양이, 소리’는 마찰의 감각, 몸의 강도, 자신이 남긴 냄새의 흔적을 통해 공간을 이해한다. 함께 살아온 시간동안, 나는 종종 생각한다. 소리는 나를 공간으로 감각하고 있는 건 아닐까? 소리는 공간을 감각하듯이 몸의 사이사이의 틈에 스며들고 공간의 굴곡을 따라 흘러 들어간다.\n\n— ‘서로에게 공간이 된다는 것’ 노트 중",
-    "text_en": "“Sori,” the blind cat, explores space by quietly pressing her body against walls and objects.\n\nShe glides along the surface, brushing her body softly against the wall, and when she reaches a corner, she rubs her face and jaw to leave her scent behind. Then, once again, she gently sweeps her body along the wall and moves forward.\n\n“Sori” understands space through the sensation of friction, the strength of her body, and the traces of scent she leaves as she moves. In the time we have lived together, I often find myself wondering: Is Sori sensing me as part of the space?"
+    ]
   },
   {
     "title_ko": "전시 (제목 입력)",
@@ -86,7 +104,8 @@
     "folder_ko": "연루의 생태계",
     "folder_en": "Ecology of Entanglement",
     "year": "2026",
-    "hidden": true
+    "hidden": true,
+    "content": []
   },
   {
     "title_ko": "콧노래 산책",
@@ -97,17 +116,24 @@
     "folder_en": "Singing Nose",
     "year": "2020",
     "hidden": false,
-    "images": [
+    "content": [
       {
-        "layout": "full",
+        "_block": "photo",
+        "image": "",
         "caption": "콧노래 산책 Humming Walk, 2020"
       },
       {
-        "layout": "full"
+        "_block": "text",
+        "text_ko": "COVID-19 이후 단절된 일상 속에서 자신도 모르게 흥얼거리던 콧노래가 내게 주는 위로에서 콧노래 수집이 시작되었다. 만나지 못하는 다른 사람들의 콧노래와 콧노래와 함께 담긴 일상이 궁금했다. 단순히 녹음을 요청한 것이 아니라 물물교환 혹은 대가를 주고 받는 방식으로 콧노래를 수집했다.\n\n깃발에 콧노래를 담아 사람들과 같이 산책을 떠난다. 사람들은 깃발을 하나 혹은 두개를 들고 걷는다. 혼자서 사적이고 내밀한 개인의 소리(콧노래)에 귀를 기울이기도 하고, 소리를 서로 주고 받기도 하고, 소리가 모였다가 흩어지고 멀어지기도 한다. 참여자들은 자신의 발걸음의 속도로 깃발에 담긴 콧노래의 시공간을 느끼고 깃발을 흔들거나 깃발을 몸에 가까이 하거나 멀리하면서 소리의 변화를 즐긴다.\n\n‘듣는다’라는 감각을 사적인 동시에 공통적으로 만들어 어떻게 공감각의 순간으로 만들 수 있을까?",
+        "text_en": "After COVID-19, I found comfort in the little hums I would unconsciously sing to myself during my isolated daily life. That was where my collection of hums began. I became curious about the hums of others—people I could no longer meet—and the everyday stories carried within them. Instead of simply asking for recordings, I collected hums through exchanges—bartering small objects or giving something in return.\n\nWith the hums embedded in flags, we go for a walk together. Participants hold one or two flags as they walk, listening closely to these private and intimate personal sounds. The hums are sometimes shared, gathered, dispersed, or carried far away. Each person experiences the time and space of the humming stored in the flags at their own walking pace—waving the flag, bringing it close to their body, or extending it outward to feel the subtle shifts in sound.\n\nHow can the act of ‘listening’—both deeply private and inherently shared—become a moment of synesthetic connection?",
+        "align": "left"
+      },
+      {
+        "_block": "photo",
+        "image": "",
+        "caption": ""
       }
-    ],
-    "text_ko": "COVID-19 이후 단절된 일상 속에서 자신도 모르게 흥얼거리던 콧노래가 내게 주는 위로에서 콧노래 수집이 시작되었다. 만나지 못하는 다른 사람들의 콧노래와 콧노래와 함께 담긴 일상이 궁금했다. 단순히 녹음을 요청한 것이 아니라 물물교환 혹은 대가를 주고 받는 방식으로 콧노래를 수집했다.\n\n깃발에 콧노래를 담아 사람들과 같이 산책을 떠난다. 사람들은 깃발을 하나 혹은 두개를 들고 걷는다. 혼자서 사적이고 내밀한 개인의 소리(콧노래)에 귀를 기울이기도 하고, 소리를 서로 주고 받기도 하고, 소리가 모였다가 흩어지고 멀어지기도 한다. 참여자들은 자신의 발걸음의 속도로 깃발에 담긴 콧노래의 시공간을 느끼고 깃발을 흔들거나 깃발을 몸에 가까이 하거나 멀리하면서 소리의 변화를 즐긴다.\n\n‘듣는다’라는 감각을 사적인 동시에 공통적으로 만들어 어떻게 공감각의 순간으로 만들 수 있을까?",
-    "text_en": "After COVID-19, I found comfort in the little hums I would unconsciously sing to myself during my isolated daily life. That was where my collection of hums began. I became curious about the hums of others—people I could no longer meet—and the everyday stories carried within them. Instead of simply asking for recordings, I collected hums through exchanges—bartering small objects or giving something in return.\n\nWith the hums embedded in flags, we go for a walk together. Participants hold one or two flags as they walk, listening closely to these private and intimate personal sounds. The hums are sometimes shared, gathered, dispersed, or carried far away. Each person experiences the time and space of the humming stored in the flags at their own walking pace—waving the flag, bringing it close to their body, or extending it outward to feel the subtle shifts in sound.\n\nHow can the act of ‘listening’—both deeply private and inherently shared—become a moment of synesthetic connection?"
+    ]
   },
   {
     "title_ko": "콧노래 악보",
@@ -118,16 +144,24 @@
     "folder_en": "Singing Nose",
     "year": "2020–2021",
     "hidden": false,
-    "images": [
+    "content": [
       {
-        "layout": "full"
+        "_block": "photo",
+        "image": "",
+        "caption": ""
       },
       {
-        "layout": "full"
+        "_block": "text",
+        "text_ko": "수집한 콧노래를 그래픽 스코어 형태로 기록했다.",
+        "text_en": "I documented the collected humming in the form of a graphic score.",
+        "align": "left"
+      },
+      {
+        "_block": "photo",
+        "image": "",
+        "caption": ""
       }
-    ],
-    "text_ko": "수집한 콧노래를 그래픽 스코어 형태로 기록했다.",
-    "text_en": "I documented the collected humming in the form of a graphic score."
+    ]
   },
   {
     "title_ko": "싱잉노즈",
@@ -138,20 +172,29 @@
     "folder_en": "Singing Nose",
     "year": "2021",
     "hidden": false,
-    "images": [
+    "content": [
       {
-        "layout": "full",
+        "_block": "photo",
+        "image": "",
         "caption": "싱잉노즈 Singing Nose, 벽면 목탄 드로잉, 다채널 사운드 설치, 오퍼센트, 2021"
       },
       {
-        "layout": "full"
+        "_block": "text",
+        "text_ko": "2020년부터 모아온 콧노래들을 9개의 시퀀스로 구성해, 전시장 곳곳에 사운드 사건들이 펼쳐지도록 했다.\n\n산책 중 스르르 흘러나온 콧노래, 새벽녘 무심코 뱉어낸 콧노래, 맛있는 음식을 먹으며 새어 나온 콧노래들이 다채널 스피커 설치를 통해 공간에 흩어지고 머문다. 관람객들은 공간에 그려진 콧노래의 그래픽 스코어를 따라가며, 어느 순간 피식 웃음을 짓거나 자신도 모르게 흥얼거리며 따라 부르기도 한다.\n\n전시장 너머 풍경을 바라보는 동안, 그들은 콧노래가 가진 미세한 진동과 울림을 감각한다. 전시장을 떠날 때에는, 이 콧노래의 흔적이 은은한 향처럼 몸에 묻어나 일상으로 함께 돌아간다.\n\n나는 콧노래 특유의 진동감을 표현하기 위해 목탄으로 공간 전체에 악보를 그렸고, 관람객들이 소리의 분자처럼 자연스럽게 각자의 자리를 잡을 수 있도록 공간을 구성했다. 누군가의 무심한 흥얼거림이 다른 사람에게 닿아 하나의 공유된 진동으로 이어질 때, 그 울림 속에서 서로의 존재가 잠시 맞닿고 연결되는 순간이 생기기를 바랐다.",
+        "text_en": "Since 2020, I have collected humming and arranged them into nine sequences, allowing sonic events to unfold throughout the exhibition space. Hums that slipped out during a walk, those murmured absentmindedly at dawn, and the hums that emerged while enjoying a delicious meal drift and linger through a multi-channel speaker installation. Visitors follow the graphic score of humming drawn across the space—sometimes smiling to themselves, sometimes humming along almost without noticing.\n\nAs they look out at the landscape beyond the exhibition, they sense the subtle vibrations and resonances of the humming. When they leave, traces of these hums cling to them like a faint scent, accompanying them back into their daily lives.\n\nTo express the unique vibrational quality of humming, I drew a score in charcoal directly onto the space and designed the layout so that visitors could settle naturally—like molecules of sound—within it. When one person’s unintentional humming reaches another and turns into a shared vibration, I hoped to create a moment in which our existences briefly resonate and connect.",
+        "align": "left"
       },
       {
-        "layout": "full"
+        "_block": "photo",
+        "image": "",
+        "caption": ""
+      },
+      {
+        "_block": "photo",
+        "image": "",
+        "caption": ""
       }
-    ],
-    "text_ko": "2020년부터 모아온 콧노래들을 9개의 시퀀스로 구성해, 전시장 곳곳에 사운드 사건들이 펼쳐지도록 했다.\n\n산책 중 스르르 흘러나온 콧노래, 새벽녘 무심코 뱉어낸 콧노래, 맛있는 음식을 먹으며 새어 나온 콧노래들이 다채널 스피커 설치를 통해 공간에 흩어지고 머문다. 관람객들은 공간에 그려진 콧노래의 그래픽 스코어를 따라가며, 어느 순간 피식 웃음을 짓거나 자신도 모르게 흥얼거리며 따라 부르기도 한다.\n\n전시장 너머 풍경을 바라보는 동안, 그들은 콧노래가 가진 미세한 진동과 울림을 감각한다. 전시장을 떠날 때에는, 이 콧노래의 흔적이 은은한 향처럼 몸에 묻어나 일상으로 함께 돌아간다.\n\n나는 콧노래 특유의 진동감을 표현하기 위해 목탄으로 공간 전체에 악보를 그렸고, 관람객들이 소리의 분자처럼 자연스럽게 각자의 자리를 잡을 수 있도록 공간을 구성했다. 누군가의 무심한 흥얼거림이 다른 사람에게 닿아 하나의 공유된 진동으로 이어질 때, 그 울림 속에서 서로의 존재가 잠시 맞닿고 연결되는 순간이 생기기를 바랐다.",
-    "text_en": "Since 2020, I have collected humming and arranged them into nine sequences, allowing sonic events to unfold throughout the exhibition space. Hums that slipped out during a walk, those murmured absentmindedly at dawn, and the hums that emerged while enjoying a delicious meal drift and linger through a multi-channel speaker installation. Visitors follow the graphic score of humming drawn across the space—sometimes smiling to themselves, sometimes humming along almost without noticing.\n\nAs they look out at the landscape beyond the exhibition, they sense the subtle vibrations and resonances of the humming. When they leave, traces of these hums cling to them like a faint scent, accompanying them back into their daily lives.\n\nTo express the unique vibrational quality of humming, I drew a score in charcoal directly onto the space and designed the layout so that visitors could settle naturally—like molecules of sound—within it. When one person’s unintentional humming reaches another and turns into a shared vibration, I hoped to create a moment in which our existences briefly resonate and connect."
+    ]
   },
   {
     "title_ko": "콧-노래 zine",
@@ -161,9 +204,11 @@
     "folder_ko": "싱잉노즈",
     "folder_en": "Singing Nose",
     "hidden": false,
-    "images": [
+    "content": [
       {
-        "layout": "full"
+        "_block": "photo",
+        "image": "",
+        "caption": ""
       }
     ]
   },
@@ -174,34 +219,44 @@
     "group": "works",
     "year": "2018",
     "hidden": false,
-    "images": [
+    "content": [
       {
-        "layout": "full",
+        "_block": "photo",
+        "image": "",
         "caption": "flag 거리의 도구, 천, 목재, 신발, 모자, 마스크, 라바콘, 가변크기, 2018"
       },
       {
-        "layout": "full",
+        "_block": "text",
+        "text_ko": "‘flag’는 일상적으로 사용하는 물건들 사이에 끼어든 기호이자, 기존과는 다른 쓰임을 제안하는 오브제이며, 사람들에 의해 비로소 작동되는 선언이다. 사람들에게 거리로 나가 목소리를 내도록 돕는 도구이자, “신을 신고 거리로 나가 발을 구르세요”, “금지를 해킹하세요. 소리를 내지르세요” 같은 지시문을 통해 행위를 촉발하는 장치이기도 하다. 즉, 행위 없이는 작동하지 않는 오브제인 셈이다. 여기서 flag는 깃발이라는 명사가 아니라, 지쳐 있고 약하지만 여전히 소리내는 동사에 가깝다. 거리 위의 동사들은 모였다가 흩어지기를 반복하며 수많은 기호를 만들어낸다. 나는 그 기호들을 수집하고, 그것들이 지치지 않고 계속 이어질 수 있도록, 걸으면서 말하고, 침묵하면서도 소리내며, 거리를 해킹하는 생활의 장치들을 상상하고 고안해보았다. 이 작업은 그렇게 약하고 지친 몸들이 서로를 감지하고 연결하며, 다시 걷고 말하고 소리낼 수 있도록 돕는 동사로서의 flag를 제안한다.",
+        "text_en": "“flag” is a sign that slips into the ordinary objects of everyday life, an object that proposes a use different from what is already given, and a declaration that only comes into operation through people. It is both a tool that helps people step into the street and raise their voices, and a device that provokes action through instructions such as, “Put on your shoes, go out into the street, and stomp your feet,” or “Hack the prohibition. Shout out loud.” In this sense, it is an object that cannot function without action. Here, flag is not a noun referring to a banner, but something closer to a verb: exhausted and fragile, yet still making sound. Verbs on the street gather and scatter, creating countless signs in the process. I collected those signs and devised everyday devices that could help them continue without exhaustion—devices for speaking while walking, making sound through silence, and hacking the street. This work proposes flag as a verb that helps tired and vulnerable bodies sense one another, connect, and begin again to walk, speak, and make sound.",
+        "align": "left"
+      },
+      {
+        "_block": "photo",
+        "image": "",
         "caption": "flag 거리의 도구, 천, 목재, 신발, 모자, 마스크, 라바콘, 가변크기, 2018"
       },
       {
-        "layout": "full",
+        "_block": "photo",
+        "image": "",
         "caption": "flag 거리의 도구, 신발, 가변크기, 2018"
       },
       {
-        "layout": "full",
+        "_block": "photo",
+        "image": "",
         "caption": "flag 거리의 도구, 모자, 마스크에 자수, 가변크기, 2018"
       },
       {
-        "layout": "full",
+        "_block": "photo",
+        "image": "",
         "caption": "flag 거리의 도구, 모자, 마스크에 자수, 가변크기, 2018"
       },
       {
-        "layout": "full",
+        "_block": "photo",
+        "image": "",
         "caption": "flag drawing"
       }
-    ],
-    "text_ko": "‘flag’는 일상적으로 사용하는 물건들 사이에 끼어든 기호이자, 기존과는 다른 쓰임을 제안하는 오브제이며, 사람들에 의해 비로소 작동되는 선언이다. 사람들에게 거리로 나가 목소리를 내도록 돕는 도구이자, “신을 신고 거리로 나가 발을 구르세요”, “금지를 해킹하세요. 소리를 내지르세요” 같은 지시문을 통해 행위를 촉발하는 장치이기도 하다. 즉, 행위 없이는 작동하지 않는 오브제인 셈이다. 여기서 flag는 깃발이라는 명사가 아니라, 지쳐 있고 약하지만 여전히 소리내는 동사에 가깝다. 거리 위의 동사들은 모였다가 흩어지기를 반복하며 수많은 기호를 만들어낸다. 나는 그 기호들을 수집하고, 그것들이 지치지 않고 계속 이어질 수 있도록, 걸으면서 말하고, 침묵하면서도 소리내며, 거리를 해킹하는 생활의 장치들을 상상하고 고안해보았다. 이 작업은 그렇게 약하고 지친 몸들이 서로를 감지하고 연결하며, 다시 걷고 말하고 소리낼 수 있도록 돕는 동사로서의 flag를 제안한다.",
-    "text_en": "“flag” is a sign that slips into the ordinary objects of everyday life, an object that proposes a use different from what is already given, and a declaration that only comes into operation through people. It is both a tool that helps people step into the street and raise their voices, and a device that provokes action through instructions such as, “Put on your shoes, go out into the street, and stomp your feet,” or “Hack the prohibition. Shout out loud.” In this sense, it is an object that cannot function without action. Here, flag is not a noun referring to a banner, but something closer to a verb: exhausted and fragile, yet still making sound. Verbs on the street gather and scatter, creating countless signs in the process. I collected those signs and devised everyday devices that could help them continue without exhaustion—devices for speaking while walking, making sound through silence, and hacking the street. This work proposes flag as a verb that helps tired and vulnerable bodies sense one another, connect, and begin again to walk, speak, and make sound."
+    ]
   },
   {
     "title_ko": "집, 방, 세입자",
@@ -210,14 +265,19 @@
     "group": "works",
     "year": "2015",
     "hidden": false,
-    "images": [
+    "content": [
       {
-        "layout": "full",
+        "_block": "photo",
+        "image": "",
         "caption": "집, 방, 세입자 House, Room, Tenant, 출판 Publication, 130 × 210 mm, 48p, 2015"
+      },
+      {
+        "_block": "text",
+        "text_ko": "《집, 방, 세입자》는 집과 방을 둘러싼 집주인과 세입자의 관계, 그리고 혼자 살아가는 여성 세입자로서 마주하게 되는 감각과 현실을 자연과학의 법칙에 빗대어 유머러스하면서도 씁쓸하게 풀어낸 책이다. 혼자 살며 체감한 부동산의 높은 벽, 집주인과의 미묘한 권력 관계, 같은 건물이나 동네에서 마주치는 다른 세입자들과의 거리와 긴장, 그리고 여성 1인 가구로 살아가며 겪게 되는 불안과 감각들을 물리 법칙이나 과학적 개념에 빗대어 서술했다.\n\n목차 — 부동산력 / 부동산 관성의 법칙 / 이사 가속도 법칙 / 부동산 부력 / 월세방 직교좌표",
+        "text_en": "House, Room, Tenant is a book that humorously yet bitterly narrates the relationships between landlords and tenants surrounding houses and rooms, as well as the sensations and realities encountered by a woman living alone as a tenant, through the lens of the laws of natural science. It draws on the high walls of real estate I felt while living alone, the subtle power dynamics between landlord and tenant, the distance and tension with other tenants encountered in the same building or neighborhood, and the anxieties and sensations of living as a single woman household, describing them through the metaphor of physical laws and scientific concepts.\n\nContents — Real Estate Force / The Law of Real Estate Inertia / The Law of Moving Acceleration / Real Estate Buoyancy / Orthogonal Coordinates of a Monthly Rental Room",
+        "align": "left"
       }
-    ],
-    "text_ko": "《집, 방, 세입자》는 집과 방을 둘러싼 집주인과 세입자의 관계, 그리고 혼자 살아가는 여성 세입자로서 마주하게 되는 감각과 현실을 자연과학의 법칙에 빗대어 유머러스하면서도 씁쓸하게 풀어낸 책이다. 혼자 살며 체감한 부동산의 높은 벽, 집주인과의 미묘한 권력 관계, 같은 건물이나 동네에서 마주치는 다른 세입자들과의 거리와 긴장, 그리고 여성 1인 가구로 살아가며 겪게 되는 불안과 감각들을 물리 법칙이나 과학적 개념에 빗대어 서술했다.\n\n목차 — 부동산력 / 부동산 관성의 법칙 / 이사 가속도 법칙 / 부동산 부력 / 월세방 직교좌표",
-    "text_en": "House, Room, Tenant is a book that humorously yet bitterly narrates the relationships between landlords and tenants surrounding houses and rooms, as well as the sensations and realities encountered by a woman living alone as a tenant, through the lens of the laws of natural science. It draws on the high walls of real estate I felt while living alone, the subtle power dynamics between landlord and tenant, the distance and tension with other tenants encountered in the same building or neighborhood, and the anxieties and sensations of living as a single woman household, describing them through the metaphor of physical laws and scientific concepts.\n\nContents — Real Estate Force / The Law of Real Estate Inertia / The Law of Moving Acceleration / Real Estate Buoyancy / Orthogonal Coordinates of a Monthly Rental Room"
+    ]
   },
   {
     "title_ko": "므브프",
@@ -225,19 +285,29 @@
     "id": "mbp",
     "group": "collab",
     "hidden": false,
-    "images": [
+    "content": [
       {
-        "layout": "full"
+        "_block": "photo",
+        "image": "",
+        "caption": ""
       },
       {
-        "layout": "full"
+        "_block": "text",
+        "text_ko": "‘므브프(M_B_P)’는 입술의 떨림과 공기의 흐름, 몸을 통과하는 울림을 구분하며 익혀가는 말이다. ‘므’는 힘을 주지 않고 편안히 내쉬는 숨, ‘브’는 조금 더 강하게 밀어내는 공기, ‘프’는 온몸을 쥐어짜듯 내보내는 소리다. 이 과정은 단순한 발음 훈련이 아니라, 몸이 진동하는 몸이 되어가는 과정이기도 하다.\n\n들리는 것이 자연스러운 사람인 백구(청인)와, 들리지 않는 것이 자연스러운 사람인 은설(구화인)은 함께 ‘보이는 소리’와 ‘촉각적인 진동’을 실험해왔다. 두 사람은 서로 다른 감각의 세계를 공놀이하듯 주고받으며, 소리를 듣고, 만지고, 그린다.\n\n소리는 들리는 동시에 보이고, 만져지기도 하는 사건이다. ‘므브프’는 소리를 낼 때 몸에서 발생하는 진동을 서로의 몸으로 느껴보고, 사물을 만지며 소리를 유추하고, 움직임을 통해 소리를 발생시키고, 그 소리를 다시 그려보는 릴렉스드 퍼포먼스다. 비장애인뿐 아니라 장애인도 함께 참여할 수 있도록 수어통역과 문자통역을 병행했으며, 공연 중에는 조명의 밝기를 일정하게 유지하고 관객석과 무대의 경계를 나누지 않은 채 참여자들의 개입과 참여 속에서 진행된다. 감각을 함께 꺼내놓고, 같이 보고, 듣고, 움직이며 하나의 사건을 만들어가는 이 경험은 워크숍, 전시, 퍼포먼스의 형태로 계속 확장하고 있다.",
+        "text_en": "M_B_P is a set of sounds learned by distinguishing the trembling of the lips, the flow of air, and the resonance passing through the body. “M” is a breath released gently and without force, “B” is air pushed out a little more strongly, and “P” is a sound expelled as if squeezing the whole body. This process is not simply vocal training, but also a process of becoming a body that vibrates.\n\nBaekgu, for whom hearing is natural, and Eunseol, for whom not hearing is natural, have been experimenting together with “visible sound” and “tactile vibration.” The two exchange their different sensory worlds as if playing catch, listening to, touching, and drawing sound.\n\nSound is an event that is not only heard, but also seen and touched. M_B_P is a relaxed performance in which participants feel the vibrations produced in the body when making sound through one another’s bodies, infer sound by touching objects, generate sound through movement, and then draw those sounds again. In order to make the performance accessible to both disabled and non-disabled participants, sign language interpretation and live captioning were provided. During the performance, the lighting remains constant, and the boundary between audience and stage is left open so that the work unfolds through the intervention and participation of those present. This experience of bringing sensations out together—seeing, hearing, and moving together to create an event—continues to expand through workshops, exhibitions, and performances.",
+        "align": "left"
       },
       {
-        "layout": "full"
+        "_block": "photo",
+        "image": "",
+        "caption": ""
+      },
+      {
+        "_block": "photo",
+        "image": "",
+        "caption": ""
       }
-    ],
-    "text_ko": "‘므브프(M_B_P)’는 입술의 떨림과 공기의 흐름, 몸을 통과하는 울림을 구분하며 익혀가는 말이다. ‘므’는 힘을 주지 않고 편안히 내쉬는 숨, ‘브’는 조금 더 강하게 밀어내는 공기, ‘프’는 온몸을 쥐어짜듯 내보내는 소리다. 이 과정은 단순한 발음 훈련이 아니라, 몸이 진동하는 몸이 되어가는 과정이기도 하다.\n\n들리는 것이 자연스러운 사람인 백구(청인)와, 들리지 않는 것이 자연스러운 사람인 은설(구화인)은 함께 ‘보이는 소리’와 ‘촉각적인 진동’을 실험해왔다. 두 사람은 서로 다른 감각의 세계를 공놀이하듯 주고받으며, 소리를 듣고, 만지고, 그린다.\n\n소리는 들리는 동시에 보이고, 만져지기도 하는 사건이다. ‘므브프’는 소리를 낼 때 몸에서 발생하는 진동을 서로의 몸으로 느껴보고, 사물을 만지며 소리를 유추하고, 움직임을 통해 소리를 발생시키고, 그 소리를 다시 그려보는 릴렉스드 퍼포먼스다. 비장애인뿐 아니라 장애인도 함께 참여할 수 있도록 수어통역과 문자통역을 병행했으며, 공연 중에는 조명의 밝기를 일정하게 유지하고 관객석과 무대의 경계를 나누지 않은 채 참여자들의 개입과 참여 속에서 진행된다. 감각을 함께 꺼내놓고, 같이 보고, 듣고, 움직이며 하나의 사건을 만들어가는 이 경험은 워크숍, 전시, 퍼포먼스의 형태로 계속 확장하고 있다.",
-    "text_en": "M_B_P is a set of sounds learned by distinguishing the trembling of the lips, the flow of air, and the resonance passing through the body. “M” is a breath released gently and without force, “B” is air pushed out a little more strongly, and “P” is a sound expelled as if squeezing the whole body. This process is not simply vocal training, but also a process of becoming a body that vibrates.\n\nBaekgu, for whom hearing is natural, and Eunseol, for whom not hearing is natural, have been experimenting together with “visible sound” and “tactile vibration.” The two exchange their different sensory worlds as if playing catch, listening to, touching, and drawing sound.\n\nSound is an event that is not only heard, but also seen and touched. M_B_P is a relaxed performance in which participants feel the vibrations produced in the body when making sound through one another’s bodies, infer sound by touching objects, generate sound through movement, and then draw those sounds again. In order to make the performance accessible to both disabled and non-disabled participants, sign language interpretation and live captioning were provided. During the performance, the lighting remains constant, and the boundary between audience and stage is left open so that the work unfolds through the intervention and participation of those present. This experience of bringing sensations out together—seeing, hearing, and moving together to create an event—continues to expand through workshops, exhibitions, and performances."
+    ]
   },
   {
     "title_ko": "우리는 어떻게 짜일 수 있을까?",
@@ -246,18 +316,24 @@
     "group": "collab",
     "year": "2019",
     "hidden": false,
-    "images": [
+    "content": [
       {
-        "layout": "full",
+        "_block": "photo",
+        "image": "",
         "caption": "양말목으로 직조하는 모습, 황새둥지, 2014–2018"
       },
       {
-        "layout": "full",
+        "_block": "text",
+        "text_ko": "〈우리는 어떻게 짜일 수 있을까?〉는 서울 도봉구 방학동의 커뮤니티 ‘황새둥지’ 안 ‘작은 공간’에서 3년 동안 이어온 활동을 바탕으로 기획한 작업이다. 작은 공간에서는 방학동과 창동 일대에서 양말을 만드는 과정에서 나오는 산업 폐기물인 양말목을 가지고 여러 방식의 공예를 실험해왔고, 공예를 매개로 사람들 사이의 느슨한 관계를 만들어보려 했다. 여기서 ‘느슨한 관계’란 한 공간에 함께 있다고 해서 꼭 대화를 나누거나 같은 행동을 해야 하는 관계를 뜻하지 않는다. 각자가 원하는 것을 하며 시간을 보내고, 굳이 말을 하지 않아도 괜찮고, 아무것도 하지 않아도 되는 상태, 그리고 그 다음을 서로에게 요구하지 않는 태도 속에서 생겨나는 연대의 감각에 가깝다. 이는 작은 공간이 공동체를 바라보는 태도와도 맞닿아 있다. 서로 다른 삶의 형태를 존중하고, 하나로 묶이기를 강요하지 않는 것.\n\n이번 전시에서는 이러한 맥락을 이어, 관람자가 전시장 안에서 양말목 직조에 직접 참여하며 공예에 몰입하거나 ‘같이 만들어간다’는 감각을 경험해볼 수 있도록 구성했다. 직조를 위한 여러 도구들을 매개로 관람자는 앉거나 서고, 서로를 마주하거나 지나치며 몸의 자세를 바꿔가면서 작업에 참여하게 된다. 전시장 안에서는 사람들이 잠시 모였다가 흩어지고, 다시 다른 방식으로 연결되는 장면들이 전시 기간 동안 계속해서 만들어질 것이다. 〈우리는 어떻게 짜일 수 있을까?〉는 버려지는 것의 물질성 자체보다, 버려진 것을 매개로 사람이 어떻게 만나고 관계를 맺어가는지를 드러내는 작업이다.",
+        "text_en": "How Can We Be Woven? is a work conceived on the basis of three years of activity in “Small Space,” a part of the community White Stork’s Nest in Banghak-dong, Dobong-gu, Seoul. In Small Space, we experimented with various craft methods using yangmalmok, an industrial waste material produced in the process of making socks in the Banghak-dong and Chang-dong area, and tried to build loose relationships among people through craft. Here, a “loose relationship” does not mean that just because people share the same space, they must talk to one another or do the same thing. Rather, it refers to a sense of solidarity that emerges when people spend time doing what they want, feel no pressure to speak, are free to do nothing, and do not demand what comes next from one another. This is also closely connected to the way Small Space understands community: respecting different forms of life and refusing to force them into a single whole.\n\nIn this exhibition, carrying forward that context, visitors are invited to participate directly in weaving with yangmalmok in the gallery, either immersing themselves in the act of crafting itself or experiencing the sensation of “making together.” Through a variety of weaving tools, visitors can take part while sitting or standing, facing one another or passing by, continually shifting their bodily posture as they work. Throughout the exhibition, situations in which people briefly gather, disperse, and reconnect in other ways will continue to unfold. Rather than focusing on the materiality of discarded things itself, How Can We Be Woven? is a work that reveals how people meet and form relationships through what has been discarded.",
+        "align": "left"
+      },
+      {
+        "_block": "photo",
+        "image": "",
         "caption": "〈우리는 어떻게 짜일 수 있을까?〉 양말목(섬유폐기물), 나무 프레임, 가변크기, 북서울미술관 2019 서울 포커스 《두 번의 똑같은 밤은 없다》"
       }
-    ],
-    "text_ko": "〈우리는 어떻게 짜일 수 있을까?〉는 서울 도봉구 방학동의 커뮤니티 ‘황새둥지’ 안 ‘작은 공간’에서 3년 동안 이어온 활동을 바탕으로 기획한 작업이다. 작은 공간에서는 방학동과 창동 일대에서 양말을 만드는 과정에서 나오는 산업 폐기물인 양말목을 가지고 여러 방식의 공예를 실험해왔고, 공예를 매개로 사람들 사이의 느슨한 관계를 만들어보려 했다. 여기서 ‘느슨한 관계’란 한 공간에 함께 있다고 해서 꼭 대화를 나누거나 같은 행동을 해야 하는 관계를 뜻하지 않는다. 각자가 원하는 것을 하며 시간을 보내고, 굳이 말을 하지 않아도 괜찮고, 아무것도 하지 않아도 되는 상태, 그리고 그 다음을 서로에게 요구하지 않는 태도 속에서 생겨나는 연대의 감각에 가깝다. 이는 작은 공간이 공동체를 바라보는 태도와도 맞닿아 있다. 서로 다른 삶의 형태를 존중하고, 하나로 묶이기를 강요하지 않는 것.\n\n이번 전시에서는 이러한 맥락을 이어, 관람자가 전시장 안에서 양말목 직조에 직접 참여하며 공예에 몰입하거나 ‘같이 만들어간다’는 감각을 경험해볼 수 있도록 구성했다. 직조를 위한 여러 도구들을 매개로 관람자는 앉거나 서고, 서로를 마주하거나 지나치며 몸의 자세를 바꿔가면서 작업에 참여하게 된다. 전시장 안에서는 사람들이 잠시 모였다가 흩어지고, 다시 다른 방식으로 연결되는 장면들이 전시 기간 동안 계속해서 만들어질 것이다. 〈우리는 어떻게 짜일 수 있을까?〉는 버려지는 것의 물질성 자체보다, 버려진 것을 매개로 사람이 어떻게 만나고 관계를 맺어가는지를 드러내는 작업이다.",
-    "text_en": "How Can We Be Woven? is a work conceived on the basis of three years of activity in “Small Space,” a part of the community White Stork’s Nest in Banghak-dong, Dobong-gu, Seoul. In Small Space, we experimented with various craft methods using yangmalmok, an industrial waste material produced in the process of making socks in the Banghak-dong and Chang-dong area, and tried to build loose relationships among people through craft. Here, a “loose relationship” does not mean that just because people share the same space, they must talk to one another or do the same thing. Rather, it refers to a sense of solidarity that emerges when people spend time doing what they want, feel no pressure to speak, are free to do nothing, and do not demand what comes next from one another. This is also closely connected to the way Small Space understands community: respecting different forms of life and refusing to force them into a single whole.\n\nIn this exhibition, carrying forward that context, visitors are invited to participate directly in weaving with yangmalmok in the gallery, either immersing themselves in the act of crafting itself or experiencing the sensation of “making together.” Through a variety of weaving tools, visitors can take part while sitting or standing, facing one another or passing by, continually shifting their bodily posture as they work. Throughout the exhibition, situations in which people briefly gather, disperse, and reconnect in other ways will continue to unfold. Rather than focusing on the materiality of discarded things itself, How Can We Be Woven? is a work that reveals how people meet and form relationships through what has been discarded."
+    ]
   },
   {
     "title_ko": "불온한 공동체, 불화하는 말들의 기록",
@@ -266,14 +342,19 @@
     "group": "collab",
     "year": "2016",
     "hidden": false,
-    "images": [
+    "content": [
       {
-        "layout": "full",
+        "_block": "photo",
+        "image": "",
         "caption": "불온한 공동체, 불화하는 말들의 기록, 천에 자수, 100 × 1,100 cm, 2016, SeMA 비엔날레 미디어시티서울 제작지원"
+      },
+      {
+        "_block": "text",
+        "text_ko": "2014년부터 2018년까지 서울 도봉구 방학동에서 지하 공예작업실을 운영하며, 그곳에서 만난 10~40대 여성들과 함께 〈불온한 공동체, 불화하는 말들의 기록〉을 제작했다. 이 작업은 중심으로 수렴되지 못하고 미끄러져 주변부로 밀려난 말들과 기호들, 혐오와 분노, 개발과 재난의 언어를 스킬자수, 니들포인트, 십자수 등 다양한 공예 기법으로 엮어낸 타피스트리 작업이다. 장식으로 기능하는 공예를 넘어, 사회적 발화와 불화의 장으로서 공예의 가능성을 실험하고자 했다.\n\n같이 만든 이: 김명진, 김영미, 배지현, 이은미, 서윤, 정재은",
+        "text_en": "From 2014 to 2018, I operated an underground craft studio in Banghak-dong, Dobong-gu, Seoul, where I produced A Discordant Community, Story of Rebellious Words in collaboration with women in their teens to forties whom I met there. This tapestry work interweaves words and signs pushed to the margins rather than gathered into the center, as well as the languages of hatred and anger, development and disaster, using a variety of craft techniques such as latch hook, needlepoint, and cross-stitch. Through this work, I sought to explore the possibilities of craft not as decoration, but as a site of social utterance and dissonance.\n\nCollaborators: Kim Myungjin, Kim Youngmi, Bae Jihyun, Lee Eunmi, Seo Yoon, Jeong Jae-eun",
+        "align": "left"
       }
-    ],
-    "text_ko": "2014년부터 2018년까지 서울 도봉구 방학동에서 지하 공예작업실을 운영하며, 그곳에서 만난 10~40대 여성들과 함께 〈불온한 공동체, 불화하는 말들의 기록〉을 제작했다. 이 작업은 중심으로 수렴되지 못하고 미끄러져 주변부로 밀려난 말들과 기호들, 혐오와 분노, 개발과 재난의 언어를 스킬자수, 니들포인트, 십자수 등 다양한 공예 기법으로 엮어낸 타피스트리 작업이다. 장식으로 기능하는 공예를 넘어, 사회적 발화와 불화의 장으로서 공예의 가능성을 실험하고자 했다.\n\n같이 만든 이: 김명진, 김영미, 배지현, 이은미, 서윤, 정재은",
-    "text_en": "From 2014 to 2018, I operated an underground craft studio in Banghak-dong, Dobong-gu, Seoul, where I produced A Discordant Community, Story of Rebellious Words in collaboration with women in their teens to forties whom I met there. This tapestry work interweaves words and signs pushed to the margins rather than gathered into the center, as well as the languages of hatred and anger, development and disaster, using a variety of craft techniques such as latch hook, needlepoint, and cross-stitch. Through this work, I sought to explore the possibilities of craft not as decoration, but as a site of social utterance and dissonance.\n\nCollaborators: Kim Myungjin, Kim Youngmi, Bae Jihyun, Lee Eunmi, Seo Yoon, Jeong Jae-eun"
+    ]
   },
   {
     "title_ko": "그래픽 디자인",
@@ -283,18 +364,24 @@
     "folder_ko": "디자인",
     "folder_en": "Design",
     "hidden": false,
-    "images": [
+    "content": [
       {
-        "layout": "full",
+        "_block": "photo",
+        "image": "",
         "caption": "트랜스젠더는 어디에나 있어요. Transgender People Are Everywhere, 2024"
       },
       {
-        "layout": "full",
+        "_block": "text",
+        "text_ko": "나는 연대의 한 방식으로 디자인을 한다. 내가 가보았던 곳과 만났던 이들을 기록하고, 그것을 웹이나 오프라인의 형태로 나눈다. 디자인은 더 많은 사람들에게 닿고, 연결을 확장해가는 방식이기도 하다. 나는 디자인을 통해 더 많은 존재들과 연결되기를 바란다. 비인간 존재와 아직 언어로 붙잡히지 않은 반짝임들까지도. 그리고 그 연결이 더 넓고 멀리 스며들기를 바란다.\n\n〈트랜스젠더는 어디에나 있어요〉 2024\n\n3월 31일은 트랜스젠더 가시화의 날(TDoV)입니다. 우주에 수많은 별들처럼 저마다의 크기와 빛으로 존재하는 이들을 그려보았습니다. 알아차리지 못할 뿐 밤하늘의 별처럼 우리는 어디에나 있습니다.\n\n〈트랜스젠더, 트랜스젠더, 우리는 어디든지 갈 수 있어〉 2026\n\n경계를 넘어, 파도를 타듯, 빛을 따라 세상을 가로지르는 트랜스젠더, 트랜스젠더, 우리는 어디든 갈 수 있어.",
+        "text_en": "I design as one way of practicing solidarity. I record the places I have been and the beings I have encountered, and share them through the web or in offline forms. Design is also a way of reaching more people and expanding connection. Through design, I hope to connect with more beings, including nonhuman beings and those glimmers not yet grasped by language. And I hope those connections will spread farther and wider, permeating more deeply.\n\nTransgender People Are Everywhere, 2024\n\nMarch 31 is Transgender Day of Visibility (TDoV). I imagined beings who exist in their own size and light, like the countless stars in the universe. We may not always notice them, but like the stars in the night sky, we are everywhere.\n\nTransgender, Transgender, We Can Go Anywhere, 2026\n\nCrossing boundaries, riding waves, following light as they move across the world—transgender people, transgender people, we can go anywhere.",
+        "align": "left"
+      },
+      {
+        "_block": "photo",
+        "image": "",
         "caption": "트랜스젠더, 트랜스젠더, 우리는 어디든지 갈 수 있어. Transgender, Transgender, We Can Go Anywhere, 2026"
       }
-    ],
-    "text_ko": "나는 연대의 한 방식으로 디자인을 한다. 내가 가보았던 곳과 만났던 이들을 기록하고, 그것을 웹이나 오프라인의 형태로 나눈다. 디자인은 더 많은 사람들에게 닿고, 연결을 확장해가는 방식이기도 하다. 나는 디자인을 통해 더 많은 존재들과 연결되기를 바란다. 비인간 존재와 아직 언어로 붙잡히지 않은 반짝임들까지도. 그리고 그 연결이 더 넓고 멀리 스며들기를 바란다.\n\n〈트랜스젠더는 어디에나 있어요〉 2024\n\n3월 31일은 트랜스젠더 가시화의 날(TDoV)입니다. 우주에 수많은 별들처럼 저마다의 크기와 빛으로 존재하는 이들을 그려보았습니다. 알아차리지 못할 뿐 밤하늘의 별처럼 우리는 어디에나 있습니다.\n\n〈트랜스젠더, 트랜스젠더, 우리는 어디든지 갈 수 있어〉 2026\n\n경계를 넘어, 파도를 타듯, 빛을 따라 세상을 가로지르는 트랜스젠더, 트랜스젠더, 우리는 어디든 갈 수 있어.",
-    "text_en": "I design as one way of practicing solidarity. I record the places I have been and the beings I have encountered, and share them through the web or in offline forms. Design is also a way of reaching more people and expanding connection. Through design, I hope to connect with more beings, including nonhuman beings and those glimmers not yet grasped by language. And I hope those connections will spread farther and wider, permeating more deeply.\n\nTransgender People Are Everywhere, 2024\n\nMarch 31 is Transgender Day of Visibility (TDoV). I imagined beings who exist in their own size and light, like the countless stars in the universe. We may not always notice them, but like the stars in the night sky, we are everywhere.\n\nTransgender, Transgender, We Can Go Anywhere, 2026\n\nCrossing boundaries, riding waves, following light as they move across the world—transgender people, transgender people, we can go anywhere."
+    ]
   },
   {
     "title_ko": "무대 디자인",
@@ -304,21 +391,29 @@
     "folder_ko": "디자인",
     "folder_en": "Design",
     "hidden": false,
-    "images": [
+    "content": [
       {
-        "layout": "full",
+        "_block": "photo",
+        "image": "",
         "caption": "어라운드 마로니에"
       },
       {
-        "layout": "full",
+        "_block": "text",
+        "text_ko": "어라운드 마로니에\n\n등장인물, 세종문화회관 S씨어터, 2022",
+        "text_en": "",
+        "align": "left"
+      },
+      {
+        "_block": "photo",
+        "image": "",
         "caption": "등장인물, 세종문화회관 S씨어터, 2022"
       },
       {
-        "layout": "full",
+        "_block": "photo",
+        "image": "",
         "caption": "등장인물, 세종문화회관 S씨어터, 2022"
       }
-    ],
-    "text_ko": "어라운드 마로니에\n\n등장인물, 세종문화회관 S씨어터, 2022"
+    ]
   },
   {
     "title_ko": "소개",
@@ -326,7 +421,13 @@
     "id": "about",
     "group": "info",
     "hidden": false,
-    "text_ko": "109 백구 | Baekgu\n\n작업을 시작할 때 ‘나’보다, 나에게 찾아오는 관계에서 출발합니다. 장애, 비인간 존재, 감각의 흐름을 중심으로 ‘연루의 감각’과 관계의 생태계를 탐구하고 있으며, 그 과정을 드로잉, 사운드 설치, 워크숍 등의 형식으로 기록해오고 있습니다.\n\n코로나 시기에는 서로 만날 수 없는 상황 속에서 사람들의 콧노래를 수집하는 작업을 했고, 장애 커뮤니티와의 협업을 통해 서로 다른 몸과 감각을 가진 사람들이 만날 수 있는 방식을 고민해왔습니다. 최근에는 황색망사점균을 배양하며 비인간 존재와 함께 보내는 시간을 관찰일지와 드로잉으로 기록하고, 점균의 생애와 나의 일상이 겹쳐지는 리듬을 탐구하고 있습니다.\n\nEmail: whitenightkim@gmail.com\nInstagram: @whitenightkim",
-    "text_en": "I begin my work not from myself, but from the relationships that come to me. I explore a “sense of entanglement” and relational ecologies through drawing, sound installations, and workshops, focusing on disability, nonhuman beings, and sensory flows.\n\nDuring the COVID-19 pandemic, I collected people’s humming to create forms of connection at a distance, and through collaborations with disability communities, I have explored ways for people with different bodies and sensory experiences to meet. Recently, I have been cultivating Physarum polycephalum (yellow slime mold), documenting time spent with this nonhuman organism through observation journals and drawings, and investigating the overlapping rhythms of its life and my own."
+    "content": [
+      {
+        "_block": "text",
+        "text_ko": "109 백구 | Baekgu\n\n작업을 시작할 때 ‘나’보다, 나에게 찾아오는 관계에서 출발합니다. 장애, 비인간 존재, 감각의 흐름을 중심으로 ‘연루의 감각’과 관계의 생태계를 탐구하고 있으며, 그 과정을 드로잉, 사운드 설치, 워크숍 등의 형식으로 기록해오고 있습니다.\n\n코로나 시기에는 서로 만날 수 없는 상황 속에서 사람들의 콧노래를 수집하는 작업을 했고, 장애 커뮤니티와의 협업을 통해 서로 다른 몸과 감각을 가진 사람들이 만날 수 있는 방식을 고민해왔습니다. 최근에는 황색망사점균을 배양하며 비인간 존재와 함께 보내는 시간을 관찰일지와 드로잉으로 기록하고, 점균의 생애와 나의 일상이 겹쳐지는 리듬을 탐구하고 있습니다.\n\nEmail: whitenightkim@gmail.com\nInstagram: @whitenightkim",
+        "text_en": "I begin my work not from myself, but from the relationships that come to me. I explore a “sense of entanglement” and relational ecologies through drawing, sound installations, and workshops, focusing on disability, nonhuman beings, and sensory flows.\n\nDuring the COVID-19 pandemic, I collected people’s humming to create forms of connection at a distance, and through collaborations with disability communities, I have explored ways for people with different bodies and sensory experiences to meet. Recently, I have been cultivating Physarum polycephalum (yellow slime mold), documenting time spent with this nonhuman organism through observation journals and drawings, and investigating the overlapping rhythms of its life and my own.",
+        "align": "left"
+      }
+    ]
   }
 ]
