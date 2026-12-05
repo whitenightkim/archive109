@@ -38,6 +38,12 @@
       {
         "image": "/images/Screenshot 2026-12-05 at 20.22.21.png",
         "_block": "photo"
+      },
+      {
+        "text_ko": "'연루의 기록일지'는 slimemold.xyz에서 더 읽어볼 수 있다.",
+        "text_en": "You can read more of my Entanglement Log at slimemold.xyz",
+        "align": "left",
+        "_block": "text"
       }
     ]
   },
@@ -52,22 +58,27 @@
     "hidden": false,
     "content": [
       {
+        "image": "/images/저용량.jpg",
         "caption": "21일간의 황색망사점균의 리듬을 시각화한 그래픽 스코어, 종이에 과슈, 펜, 636 × 469 mm, 2025",
         "_block": "photo"
+      },
+      {
+        "image": "/images/저용량_2-1.jpg",
+        "caption": " 21일간의 황색망사점균의 리듬을 시각화한 그래픽 스코어 종이에 과슈, 펜 636 x 469mm 2025",
+        "_block": "photo"
+      },
+      {
+        "image_1": "/images/점균스코어.jpg",
+        "caption_1": "점균 스코어 Slime Mold Graphic Score 2025",
+        "image_2": "/images/곰팡이스코어.jpg",
+        "caption_2": "곰팡이 스코어 Fungal Graphic Score 2025",
+        "_block": "photos"
       },
       {
         "text_ko": "황색망사점균(Physarum polycephalum)은 9cm 페트리 접시 안에서 약 21일간 살아간다.\n\n점균의 생애는 시작, 번짐, 확장, 감염, 소멸 그리고 다시 배양으로 이어지는 순환 구조를 가진다. 나는 이 주기를 관찰하며 점균의 움직임을 음악적 리듬과 기호로 번역해 그래픽 스코어(graphic score)로 기록했다. 초기에는 점의 진동과 선의 농도로 미세한 리듬이 형성되고, 확산기에는 곡선과 분지들이 반복 확장되며 박자와 속도의 패턴을 만든다. 감염과 소멸의 시기에는 리듬이 느려지고 여백이 늘어난다. 다음 접시의 첫 흔적으로 이어지는 순환의 박자가 시작된다. 이 스코어는 점균의 생태적 리듬을 시각화한 악보로, 삶과 죽음, 확산과 침묵의 시간을 하나의 리듬 구조로 드러낸다.",
         "text_en": "Physarum polycephalum lives for approximately 21 days inside a 9 cm Petri dish.\n\nIts life cycle follows a circular progression of emergence, spread, expansion, infection, decline, and cultivation anew. By observing this cycle, I translated the organism’s movements into musical rhythms and symbols, recording them as a graphic score.\n\nIn its early stage, subtle vibrations of dots and variations in line density form delicate rhythms. During the phase of expansion, recurring curves and branching structures create patterns of tempo and movement. In periods of infection and decay, the rhythm slows and the spaces between marks widen. The cycle begins again with the first trace in the next dish, marking the downbeat of a new measure.\n\nThis score visualizes the ecological rhythms of the slime mold—revealing its cycles of life and death, expansion and stillness—as a single rhythmic structure.",
         "align": "left",
         "_block": "text"
-      },
-      {
-        "caption": "점균 스코어 Slime Mold Graphic Score, 2025",
-        "_block": "photo"
-      },
-      {
-        "caption": "곰팡이 스코어 Fungal Graphic Score, 2025",
-        "_block": "photo"
       }
     ]
   },
