@@ -67,6 +67,8 @@ body.on-page #bg, body.on-page .side{display:none}
 .page .year{font-size:13px; margin-top:10px}
 .page figure{margin:36px 0 0}
 .page figure img{display:block; width:100%; height:auto}
+.page .block{margin-top:72px}
+.page .block > figure:first-child, .page .block > .pair:first-child{margin-top:0}
 .page .pair{display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:36px; align-items:start}
 .page .pair figure{margin:0}
 .page figcaption{margin-top:8px; font-size:12px; line-height:1.5; opacity:.75}
@@ -100,6 +102,7 @@ body.on-page #bg, body.on-page .side{display:none}
   .page h1{font-size:22px}
   .page figure{margin-top:28px}
   .page .pair{gap:10px; margin-top:28px}
+  .page .block{margin-top:56px}
   .page .text{margin-top:32px}
 }
 </style>
@@ -203,6 +206,12 @@ body.on-page #bg, body.on-page .side{display:none}
       ${w.text_ko ? `<div class="text ko" lang="ko">${paras(w.text_ko)}</div>` : ''}
       ${w.text_en ? `<div class="text en" lang="en">${paras(w.text_en)}</div>` : ''}
       ${bl.slice(1).join('')}
+      ${(w.blocks||[]).map(k => {
+        const bi = blocks((k.images||[]).filter(m => m && m.image));
+        return `<section class="block">${bi.join('')}
+          ${k.text_ko ? `<div class="text ko" lang="ko">${paras(k.text_ko)}</div>` : ''}
+          ${k.text_en ? `<div class="text en" lang="en">${paras(k.text_en)}</div>` : ''}</section>`;
+      }).join('')}
       <nav class="pager" aria-label="이전·다음 작업">${link(sib[k-1],'prev','← ','')}${link(sib[k+1],'next','',' →')}</nav>
     </article>`;
   }
