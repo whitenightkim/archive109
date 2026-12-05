@@ -75,8 +75,24 @@
         "_block": "photos"
       },
       {
-        "text_ko": "황색망사점균(Physarum polycephalum)은 9cm 페트리 접시 안에서 약 21일간 살아간다.\n\n점균의 생애는 시작, 번짐, 확장, 감염, 소멸 그리고 다시 배양으로 이어지는 순환 구조를 가진다. 나는 이 주기를 관찰하며 점균의 움직임을 음악적 리듬과 기호로 번역해 그래픽 스코어(graphic score)로 기록했다. 초기에는 점의 진동과 선의 농도로 미세한 리듬이 형성되고, 확산기에는 곡선과 분지들이 반복 확장되며 박자와 속도의 패턴을 만든다. 감염과 소멸의 시기에는 리듬이 느려지고 여백이 늘어난다. 다음 접시의 첫 흔적으로 이어지는 순환의 박자가 시작된다. 이 스코어는 점균의 생태적 리듬을 시각화한 악보로, 삶과 죽음, 확산과 침묵의 시간을 하나의 리듬 구조로 드러낸다.",
-        "text_en": "Physarum polycephalum lives for approximately 21 days inside a 9 cm Petri dish.\n\nIts life cycle follows a circular progression of emergence, spread, expansion, infection, decline, and cultivation anew. By observing this cycle, I translated the organism’s movements into musical rhythms and symbols, recording them as a graphic score.\n\nIn its early stage, subtle vibrations of dots and variations in line density form delicate rhythms. During the phase of expansion, recurring curves and branching structures create patterns of tempo and movement. In periods of infection and decay, the rhythm slows and the spaces between marks widen. The cycle begins again with the first trace in the next dish, marking the downbeat of a new measure.\n\nThis score visualizes the ecological rhythms of the slime mold—revealing its cycles of life and death, expansion and stillness—as a single rhythmic structure.",
+        "text_ko": "황색망사점균(Physarum polycephalum, slimemold)은 9cm 페트리 접시 안에서 약 21일간 살아간다.\n\n점균의 생애는 시작, 번짐, 확장, 감염, 소멸 그리고 다시 배양으로 이어지는 순환 구조를 가진다. 나는 이 주기를 관찰하며 점균의 움직임을 음악적 리듬과 기호로 번역해 그래픽 스코어(graphic score)로 기록했다. 초기에는 점의 진동과 선의 농도로 미세한 리듬이 형성되고, 확산기에는 곡선과 분지들이 반복 확장되며 박자와 속도의 패턴을 만든다. 감염과 소멸의 시기에는 리듬이 느려지고 여백이 늘어난다. 다음 접시의 첫 흔적으로 이어지는 순환의 박자가 시작된다. 이 스코어는 점균의 생태적 리듬을 시각화한 악보로, 삶과 죽음, 확산과 침묵의 시간을 하나의 리듬 구조로 드러낸다.",
+        "text_en": "Physarum polycephalum(slimemold) lives for approximately 21 days inside a 9 cm Petri dish.\n\nIts life cycle follows a circular progression of emergence, spread, expansion, infection, decline, and cultivation anew. By observing this cycle, I translated the organism’s movements into musical rhythms and symbols, recording them as a graphic score.\n\nIn its early stage, subtle vibrations of dots and variations in line density form delicate rhythms. During the phase of expansion, recurring curves and branching structures create patterns of tempo and movement. In periods of infection and decay, the rhythm slows and the spaces between marks widen. The cycle begins again with the first trace in the next dish, marking the downbeat of a new measure.\n\nThis score visualizes the ecological rhythms of the slime mold—revealing its cycles of life and death, expansion and stillness—as a single rhythmic structure.",
+        "align": "left",
+        "_block": "text"
+      },
+      {
+        "image": "/images/저용량_1.jpg",
+        "caption": "점균 스코어 Slime Mold Graphic Score 2026",
+        "_block": "photo"
+      },
+      {
+        "image": "/images/저용량_2.jpg",
+        "caption": "점균 스코어 Slime Mold Graphic Score 2026",
+        "_block": "photo"
+      },
+      {
+        "text_ko": "점균이 움직이는 모습을 관찰하며 그 이동 경로를 좌표 평면 위에 옮겨 그렸다. 어느 방향으로 뻗어나가는지, 어디에서 갈라지고 다시 만나는지, 여러 갈래가 어디에 모이는지 살피며 좌표로 기록했다. 그 움직임을 따라 그리면서 소리의 높낮이와 길이, 속도와 밀도를 상상했다.\n\n가느다란 갈래가 뻗어나가는 움직임, 여러 갈래가 한곳에 모이며 밀도가 높아지는 움직임, 기존의 경로가 서서히 희미해지는 모습을 음악적으로 구성했다. 좌표 사이의 간격과 이동 경로에 따라 소리의 높낮이와 지속시간을 설정하고, 여러 갈래의 움직임은 서로 다른 소리가 겹쳐지는 방식으로 표현했다. 소리가 점차 커지거나 작아지고, 미세하게 떨리거나 여러 음이 밀집되는 변화를 크레셴도, 디미누엔도, 트레몰로, 클러스터 등의 음악적 기호로 기록했다.\n\n점균이 지나간 길을 따라 그려낸 좌표들은 그렇게 하나의 악보가 되었다. 좌표값은 퓨어데이터(Pure Data)를 통해 주파수로 변환했고, 각각의 소리를 이어 붙이거나 겹쳐 들어보며 소리들 사이의 관계를 조율했다.",
+        "text_en": "While observing the movements of slime mold, I traced its paths onto a coordinate plane. I recorded the coordinates, paying attention to which directions it extended in, where its paths branched and reconnected, and where multiple branches gathered. As I traced these movements, I imagined the pitch, duration, speed, and density of sound.\n\nI translated these movements into musical forms: thin branches extending outward, multiple branches gathering and becoming denser, and existing paths gradually fading away. I determined the pitch and duration of sounds based on the distances between coordinates and the paths of movement. The movements of multiple branches were expressed through overlapping sounds. I used musical notation such as crescendo, diminuendo, tremolo, and tone clusters to record changes in volume, subtle vibrations, and the gathering of multiple tones.\n\nIn this way, the coordinates tracing the paths of slime mold became a musical score. Using Pure Data, I converted the coordinate values into frequencies. By connecting and layering the resulting sounds, I listened to and adjusted the relationships between them.",
         "align": "left",
         "_block": "text"
       }
