@@ -165,11 +165,21 @@ body.on-page #bg, body.on-page .side{display:none}
   }));
 
   // 글: 빈 줄로 문단을 나누고, 이메일과 링크는 누를 수 있게
+  // 글 안의 링크 만들기
+  //  - [보일 글자](https://주소)  → 원하는 글자에 링크
+  //  - https://주소, slimemold.xyz 같은 주소, 이메일 → 자동으로 링크
+  const LINK = /\[([^\]\n]+)\]\((https?:\/\/[^\s)]+|mailto:[^\s)]+)\)|(https?:\/\/[^\s<]*[^\s<.,;:!?)'"])|([\w.+-]+@[\w-]+(?:\.[\w-]+)+)|((?:[a-z0-9-]+\.)+(?:com|org|net|xyz|kr|io|art|co|me|info|studio|site|page|dev)(?:\/[^\s<]*[^\s<.,;:!?)'"])?)(?![\w.]*[\w])/gi;
+  function linkify(t){
+    return t.replace(LINK, (m, label, url, http, mail, bare) => {
+      if(label) return `<a href="${url}" target="_blank" rel="noopener">${label}</a>`;
+      if(http) return `<a href="${http}" target="_blank" rel="noopener">${http}</a>`;
+      if(mail) return `<a href="mailto:${mail}">${mail}</a>`;
+      return `<a href="https://${bare}" target="_blank" rel="noopener">${bare}</a>`;
+    });
+  }
   function paras(t){
-    return String(t||'').trim().split(/\n\s*\n/).filter(Boolean).map(p => '<p>' + esc(p)
-      .replace(/(https?:\/\/[^\s<]+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>')
-      .replace(/([\w.+-]+@[\w-]+\.[\w.]+)/g, '<a href="mailto:$1">$1</a>')
-      .replace(/\n/g, '<br>') + '</p>').join('');
+    return String(t||'').trim().split(/\n\s*\n/).filter(Boolean)
+      .map(p => '<p>' + linkify(esc(p)).replace(/\n/g, '<br>') + '</p>').join('');
   }
   const src = f => /^(https?:)?\//.test(f) ? f.replace(/^\//, '') : 'images/' + f;
   const fig = m => `<figure><img src="${esc(src(m.image))}" alt="${esc(m.caption||'')}" loading="lazy">${m.caption?`<figcaption>${esc(m.caption)}</figcaption>`:''}</figure>`;
