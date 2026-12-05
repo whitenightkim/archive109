@@ -40,8 +40,8 @@
         "_block": "photo"
       },
       {
-        "text_ko": "'연루의 기록일지'는 https://slimemold.xyz 에서 더 읽어볼 수 있다.",
-        "text_en": "You can read more of my Entanglement Log at https://slimemold.xyz",
+        "text_ko": "'연루의 기록일지'는 slimemold.xyz 에서 더 읽어볼 수 있다.",
+        "text_en": "You can read more of my Entanglement Log at slimemold.xyz",
         "align": "left",
         "_block": "text"
       }
