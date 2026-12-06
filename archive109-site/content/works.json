@@ -395,19 +395,22 @@
     "hidden": false,
     "content": [
       {
-        "_block": "photo"
+        "url": "https://youtu.be/7oRPpG-6kEQ?si=KLGXF0e-_bwOdePh",
+        "_block": "video"
+      },
+      {
+        "url": "https://youtu.be/5xQMOJYvt6s?si=HvJdViELGp6I0fJa",
+        "_block": "video"
+      },
+      {
+        "url": "https://youtu.be/-7ZUdJCYFSw?si=Q7PHSCZCzr6zK2vj",
+        "_block": "video"
       },
       {
         "text_ko": "‘므브프(M_B_P)’는 입술의 떨림과 공기의 흐름, 몸을 통과하는 울림을 구분하며 익혀가는 말이다. ‘므’는 힘을 주지 않고 편안히 내쉬는 숨, ‘브’는 조금 더 강하게 밀어내는 공기, ‘프’는 온몸을 쥐어짜듯 내보내는 소리다. 이 과정은 단순한 발음 훈련이 아니라, 몸이 진동하는 몸이 되어가는 과정이기도 하다.\n\n들리는 것이 자연스러운 사람인 백구(청인)와, 들리지 않는 것이 자연스러운 사람인 은설(구화인)은 함께 ‘보이는 소리’와 ‘촉각적인 진동’을 실험해왔다. 두 사람은 서로 다른 감각의 세계를 공놀이하듯 주고받으며, 소리를 듣고, 만지고, 그린다.\n\n소리는 들리는 동시에 보이고, 만져지기도 하는 사건이다. ‘므브프’는 소리를 낼 때 몸에서 발생하는 진동을 서로의 몸으로 느껴보고, 사물을 만지며 소리를 유추하고, 움직임을 통해 소리를 발생시키고, 그 소리를 다시 그려보는 릴렉스드 퍼포먼스다. 비장애인뿐 아니라 장애인도 함께 참여할 수 있도록 수어통역과 문자통역을 병행했으며, 공연 중에는 조명의 밝기를 일정하게 유지하고 관객석과 무대의 경계를 나누지 않은 채 참여자들의 개입과 참여 속에서 진행된다. 감각을 함께 꺼내놓고, 같이 보고, 듣고, 움직이며 하나의 사건을 만들어가는 이 경험은 워크숍, 전시, 퍼포먼스의 형태로 계속 확장하고 있다.",
         "text_en": "M_B_P is a set of sounds learned by distinguishing the trembling of the lips, the flow of air, and the resonance passing through the body. “M” is a breath released gently and without force, “B” is air pushed out a little more strongly, and “P” is a sound expelled as if squeezing the whole body. This process is not simply vocal training, but also a process of becoming a body that vibrates.\n\nBaekgu, for whom hearing is natural, and Eunseol, for whom not hearing is natural, have been experimenting together with “visible sound” and “tactile vibration.” The two exchange their different sensory worlds as if playing catch, listening to, touching, and drawing sound.\n\nSound is an event that is not only heard, but also seen and touched. M_B_P is a relaxed performance in which participants feel the vibrations produced in the body when making sound through one another’s bodies, infer sound by touching objects, generate sound through movement, and then draw those sounds again. In order to make the performance accessible to both disabled and non-disabled participants, sign language interpretation and live captioning were provided. During the performance, the lighting remains constant, and the boundary between audience and stage is left open so that the work unfolds through the intervention and participation of those present. This experience of bringing sensations out together—seeing, hearing, and moving together to create an event—continues to expand through workshops, exhibitions, and performances.",
         "align": "left",
         "_block": "text"
-      },
-      {
-        "_block": "photo"
-      },
-      {
-        "_block": "photo"
       }
     ]
   },
