@@ -2,7 +2,7 @@ name: Deploy archive109
 on:
   push:
     branches: [main]
-   paths-ignore:
+    paths-ignore:
       - 'archive109-site/images/**'
   workflow_dispatch:
 permissions:
