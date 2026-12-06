@@ -59,7 +59,7 @@ content:
         label: 내용 (사진과 글을 원하는 순서대로)
         type: block
         list: true
-        description: "+ 버튼으로 '사진', '사진 두 장', '영상', '글'을 추가하고, 위아래로 옮겨서 순서를 정해요. 위에서 아래로 보이는 순서 그대로 사이트에 나와요."
+        description: "+ 버튼으로 '사진', '사진 두 장', '영상·소리', '글'을 추가하고, 위아래로 옮겨서 순서를 정해요. 위에서 아래로 보이는 순서 그대로 사이트에 나와요."
         blocks:
           - name: photo
             label: 사진
@@ -87,12 +87,12 @@ content:
                 label: 오른쪽 캡션
                 type: string
           - name: video
-            label: 영상 (유튜브·비메오)
+            label: 영상·소리 (유튜브·비메오·사운드클라우드)
             fields:
               - name: url
-                label: 영상 주소
+                label: 영상·소리 주소
                 type: string
-                description: "유튜브나 비메오 영상 페이지 주소를 그대로 붙여 넣어요. 예: https://youtu.be/... 또는 https://vimeo.com/..."
+                description: "유튜브·비메오·사운드클라우드 페이지 주소를 그대로 붙여 넣어요. 예: https://youtu.be/... , https://vimeo.com/... , https://soundcloud.com/계정/곡이름"
               - name: caption
                 label: 캡션
                 type: string
