@@ -319,6 +319,7 @@
   },
   {
     "title_ko": "flag 설치",
+    "title_en": "flag instllation",
     "id": "flag-instllation",
     "group": "works",
     "folder_ko": "flag",
@@ -348,6 +349,7 @@
   },
   {
     "title_ko": "flag 드로잉",
+    "title_en": "flag drawing",
     "id": "flag-drawing",
     "group": "works",
     "folder_ko": "flag",
