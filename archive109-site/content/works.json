@@ -557,17 +557,24 @@
         "_block": "photo"
       },
       {
-        "text_ko": "어라운드 마로니에\n\n등장인물, 세종문화회관 S씨어터, 2022",
+        "title": "(아직 등장하지 않은) 등장인물 A character who has yet to appear 2022",
+        "_block": "heading"
+      },
+      {
+        "image": "/images/극단등장인물-리허설-사진-2.jpg",
+        "caption": "등장인물, 세종문화회관 S씨어터, 2022",
+        "_block": "photo"
+      },
+      {
+        "image": "/images/8e5457b7e3a43ed6c0e66f08f9c80127 (1).jpg",
+        "caption": "등장인물, 세종문화회관 S씨어터, 2022",
+        "_block": "photo"
+      },
+      {
+        "text_ko": "'등장인물'이 어디든 계속 등장할 수 있을 때 우리의 이야기가 시작된다. \n가려진 곳이 장애인 거주시설에 오래 살다가 지역 사회로 나와, 또는 나올 준비를 하며 자신의 삶을 하나씩 창작하고 있는 발달장애인들인 '등장인물'.\n\n등장인물들이 노래하고, 그림을 그리고, 춤을 추는 공간을 그들의 그림과 낙서로 디자인하였다.",
+        "text_en": "Our story begins when the ‘Characters’ can continue to appear anywhere.\nThe ‘Characters’ are people with developmental disabilities who have spent many years in residential institutions, hidden from society. Having moved into the community or preparing to do so, they are creating their own lives, one step at a time.\n\nI designed a space where the Characters sing, draw, and dance, using their own drawings and doodles.",
         "align": "left",
         "_block": "text"
-      },
-      {
-        "caption": "등장인물, 세종문화회관 S씨어터, 2022",
-        "_block": "photo"
-      },
-      {
-        "caption": "등장인물, 세종문화회관 S씨어터, 2022",
-        "_block": "photo"
       }
     ]
   },
