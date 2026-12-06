@@ -555,6 +555,21 @@
     "hidden": false,
     "content": [
       {
+        "title": "홈",
+        "note": "Home 2026",
+        "_block": "heading"
+      },
+      {
+        "image": "/images/노들에스쁘와의홈_021_정택용_20260731_저.jpg",
+        "caption": "홈Home, 노들야학2026",
+        "_block": "photo"
+      },
+      {
+        "image_1": "/images/노들에스쁘와의홈_035_정택용_20260731_저.jpg",
+        "image_2": "/images/노들에스쁘와의홈_025_정택용_20260731_저.jpg",
+        "_block": "photos"
+      },
+      {
         "title": "어라운드 마로니에",
         "note": "Around Marronnier 2023",
         "_block": "heading"
@@ -592,16 +607,6 @@
         "text_en": "Our story begins when the ‘Characters’ can continue to appear anywhere.\nThe ‘Characters’ are people with developmental disabilities who have spent many years in residential institutions, hidden from society. Having moved into the community or preparing to do so, they are creating their own lives, one step at a time.\n\nI designed a space where the Characters sing, draw, and dance, using their own drawings and doodles.",
         "align": "left",
         "_block": "text"
-      },
-      {
-        "image": "/images/노들에스쁘와의홈_021_정택용_20260731_저.jpg",
-        "caption": "홈Home, 노들야학2026",
-        "_block": "photo"
-      },
-      {
-        "title": "홈",
-        "note": "Home 2026",
-        "_block": "heading"
       }
     ]
   },
