@@ -426,7 +426,21 @@
     "hidden": false,
     "content": [
       {
+        "image": "/images/F8F12380-AB40-45A4-A4D9-D53A1EA23CFE.jpeg",
         "caption": "양말목으로 직조하는 모습, 황새둥지, 2014–2018",
+        "_block": "photo"
+      },
+      {
+        "image": "/images/DSC_8186.jpg",
+        "_block": "photo"
+      },
+      {
+        "image": "/images/DSC_8190.jpg",
+        "_block": "photo"
+      },
+      {
+        "image": "/images/DSC_8258.jpg",
+        "caption": "〈우리는 어떻게 짜일 수 있을까?〉 양말목(섬유폐기물), 나무 프레임, 가변크기, 북서울미술관 2019 서울 포커스 《두 번의 똑같은 밤은 없다》",
         "_block": "photo"
       },
       {
@@ -434,10 +448,6 @@
         "text_en": "How Can We Be Woven? is a work conceived on the basis of three years of activity in “Small Space,” a part of the community White Stork’s Nest in Banghak-dong, Dobong-gu, Seoul. In Small Space, we experimented with various craft methods using yangmalmok, an industrial waste material produced in the process of making socks in the Banghak-dong and Chang-dong area, and tried to build loose relationships among people through craft. Here, a “loose relationship” does not mean that just because people share the same space, they must talk to one another or do the same thing. Rather, it refers to a sense of solidarity that emerges when people spend time doing what they want, feel no pressure to speak, are free to do nothing, and do not demand what comes next from one another. This is also closely connected to the way Small Space understands community: respecting different forms of life and refusing to force them into a single whole.\n\nIn this exhibition, carrying forward that context, visitors are invited to participate directly in weaving with yangmalmok in the gallery, either immersing themselves in the act of crafting itself or experiencing the sensation of “making together.” Through a variety of weaving tools, visitors can take part while sitting or standing, facing one another or passing by, continually shifting their bodily posture as they work. Throughout the exhibition, situations in which people briefly gather, disperse, and reconnect in other ways will continue to unfold. Rather than focusing on the materiality of discarded things itself, How Can We Be Woven? is a work that reveals how people meet and form relationships through what has been discarded.",
         "align": "left",
         "_block": "text"
-      },
-      {
-        "caption": "〈우리는 어떻게 짜일 수 있을까?〉 양말목(섬유폐기물), 나무 프레임, 가변크기, 북서울미술관 2019 서울 포커스 《두 번의 똑같은 밤은 없다》",
-        "_block": "photo"
       }
     ]
   },
