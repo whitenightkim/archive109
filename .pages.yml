@@ -59,7 +59,7 @@ content:
         label: 내용 (사진과 글을 원하는 순서대로)
         type: block
         list: true
-        description: "+ 버튼으로 '사진', '사진 두 장', '영상·소리', '글'을 추가하고, 위아래로 옮겨서 순서를 정해요. 위에서 아래로 보이는 순서 그대로 사이트에 나와요."
+        description: "+ 버튼으로 '사진', '사진 두 장', '영상·소리', '소제목', '글'을 추가하고, 위아래로 옮겨서 순서를 정해요. 위에서 아래로 보이는 순서 그대로 사이트에 나와요."
         blocks:
           - name: photo
             label: 사진
@@ -95,6 +95,20 @@ content:
                 description: "유튜브·비메오·사운드클라우드 페이지 주소를 그대로 붙여 넣어요. 예: https://youtu.be/... , https://vimeo.com/... , https://soundcloud.com/계정/곡이름"
               - name: caption
                 label: 캡션
+                type: string
+          - name: heading
+            label: 소제목
+            fields:
+              - name: title
+                label: 소제목 (굵게)
+                type: string
+                description: "예: TDoV"
+              - name: note
+                label: 덧붙임 (보통 굵기, 소제목 바로 옆)
+                type: string
+                description: "예: (Transgender Day of Visibility)  · 필요 없으면 비워두세요."
+              - name: title_en
+                label: 영어 소제목 (아랫줄, 선택)
                 type: string
           - name: text
             label: 글
