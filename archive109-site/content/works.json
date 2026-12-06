@@ -332,18 +332,38 @@
         "_block": "photo"
       },
       {
+        "image": "/images/스크린샷 2025-12-16 19.41.30.png",
+        "caption": "flag 거리의 도구, 천, 목재, 신발, 모자, 마스크, 라바콘, 가변크기, 2018",
+        "_block": "photo"
+      },
+      {
+        "image": "/images/스크린샷 2025-12-16 19.41.40.png",
+        "caption": "flag 거리의 도구, 천, 목재, 신발, 모자, 마스크, 라바콘, 가변크기, 2018",
+        "_block": "photo"
+      },
+      {
         "text_ko": "‘flag’는 일상적으로 사용하는 물건들 사이에 끼어든 기호이자, 기존과는 다른 쓰임을 제안하는 오브제이며, 사람들에 의해 비로소 작동되는 선언이다. 사람들에게 거리로 나가 목소리를 내도록 돕는 도구이자, “신을 신고 거리로 나가 발을 구르세요”, “금지를 해킹하세요. 소리를 내지르세요” 같은 지시문을 통해 행위를 촉발하는 장치이기도 하다. 즉, 행위 없이는 작동하지 않는 오브제인 셈이다. 여기서 flag는 깃발이라는 명사가 아니라, 지쳐 있고 약하지만 여전히 소리내는 동사에 가깝다. 거리 위의 동사들은 모였다가 흩어지기를 반복하며 수많은 기호를 만들어낸다. 나는 그 기호들을 수집하고, 그것들이 지치지 않고 계속 이어질 수 있도록, 걸으면서 말하고, 침묵하면서도 소리내며, 거리를 해킹하는 생활의 장치들을 상상하고 고안해보았다. 이 작업은 그렇게 약하고 지친 몸들이 서로를 감지하고 연결하며, 다시 걷고 말하고 소리낼 수 있도록 돕는 동사로서의 flag를 제안한다.",
         "text_en": "“flag” is a sign that slips into the ordinary objects of everyday life, an object that proposes a use different from what is already given, and a declaration that only comes into operation through people. It is both a tool that helps people step into the street and raise their voices, and a device that provokes action through instructions such as, “Put on your shoes, go out into the street, and stomp your feet,” or “Hack the prohibition. Shout out loud.” In this sense, it is an object that cannot function without action. Here, flag is not a noun referring to a banner, but something closer to a verb: exhausted and fragile, yet still making sound. Verbs on the street gather and scatter, creating countless signs in the process. I collected those signs and devised everyday devices that could help them continue without exhaustion—devices for speaking while walking, making sound through silence, and hacking the street. This work proposes flag as a verb that helps tired and vulnerable bodies sense one another, connect, and begin again to walk, speak, and make sound.",
         "align": "left",
         "_block": "text"
       },
       {
-        "caption": "flag 거리의 도구, 천, 목재, 신발, 모자, 마스크, 라바콘, 가변크기, 2018",
-        "_block": "photo"
+        "image_1": "/images/DSC01205.jpg",
+        "caption_1": "flag 거리의 도구, 신발, 가변크기, 2018",
+        "image_2": "/images/DSC01228.jpg",
+        "_block": "photos"
       },
       {
-        "caption": "flag 거리의 도구, 신발, 가변크기, 2018",
-        "_block": "photo"
+        "image_1": "/images/DSC01215.jpg",
+        "caption_1": "flag  거리의 도구 모자, 마스크에 자수 가변크기 2018",
+        "image_2": "/images/DSC01217.jpg",
+        "_block": "photos"
+      },
+      {
+        "image_1": "/images/DSC01258.jpg",
+        "caption_1": "거리의 도구 우리는 연결 될수록 강하다. We are stronger when we are connected.",
+        "image_2": "/images/IMG_7859.jpg",
+        "_block": "photos"
       }
     ]
   },
