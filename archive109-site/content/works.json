@@ -395,6 +395,12 @@
       {
         "image": "/images/DSC01256.jpg",
         "_block": "photo"
+      },
+      {
+        "text_ko": "거리 위에 사람들 \n\n대답을 듣기 위해 꼭대기에 올라간 사람들, 바닥과 가깝게 진동하는 사람들, 몇 년을 거리에서 기다리는 사람들, 다시 거리로 나온 사람들, 스치는 사람들을 그린 기록물입니다. \n거리로 나가지 못해도 각자의 자리에서 울림으로 작동할 수 있도록 <그들이> 쓰고, 만들어 손에 들고 나온 소리들을 가져가세요. \n\n#flag 로 공유해주세요.",
+        "text_en": "People on the Streets\n\nThis is a record in drawings of people who climb to high places to demand an answer, people who vibrate close to the ground, people who wait in the streets for years, people who return to the streets, and people passing by.\n\nTake with you the sounds that they have written, made, and carried in their hands, so that even if you cannot take to the streets, these sounds can resonate wherever you are.\n\nPlease share with #flag.",
+        "align": "left",
+        "_block": "text"
       }
     ]
   },
