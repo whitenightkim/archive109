@@ -318,10 +318,10 @@
     ]
   },
   {
-    "title_ko": "flag",
-    "title_en": "flag",
+    "title_ko": "flag_instllation",
     "id": "flag",
     "group": "works",
+    "folder_ko": "flag",
     "year": "2018",
     "hidden": false,
     "content": [
@@ -342,10 +342,6 @@
       },
       {
         "caption": "flag 거리의 도구, 신발, 가변크기, 2018",
-        "_block": "photo"
-      },
-      {
-        "caption": "flag drawing",
         "_block": "photo"
       }
     ]
@@ -682,5 +678,13 @@
         "_block": "text"
       }
     ]
+  },
+  {
+    "title_ko": "flag_drawing",
+    "id": "flag-drawing",
+    "group": "works",
+    "folder_ko": "flag",
+    "year": "2018",
+    "hidden": false
   }
 ]
