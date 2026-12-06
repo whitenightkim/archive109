@@ -251,7 +251,11 @@
     "hidden": false,
     "content": [
       {
+        "image": "/images/IMG_2395.JPG.jpg",
         "caption": "싱잉노즈 Singing Nose, 벽면 목탄 드로잉, 다채널 사운드 설치, 오퍼센트, 2021",
+        "_block": "photo"
+      },
+      {
         "_block": "photo"
       },
       {
@@ -259,9 +263,6 @@
         "text_en": "Since 2020, I have collected humming and arranged them into nine sequences, allowing sonic events to unfold throughout the exhibition space. Hums that slipped out during a walk, those murmured absentmindedly at dawn, and the hums that emerged while enjoying a delicious meal drift and linger through a multi-channel speaker installation. Visitors follow the graphic score of humming drawn across the space—sometimes smiling to themselves, sometimes humming along almost without noticing.\n\nAs they look out at the landscape beyond the exhibition, they sense the subtle vibrations and resonances of the humming. When they leave, traces of these hums cling to them like a faint scent, accompanying them back into their daily lives.\n\nTo express the unique vibrational quality of humming, I drew a score in charcoal directly onto the space and designed the layout so that visitors could settle naturally—like molecules of sound—within it. When one person’s unintentional humming reaches another and turns into a shared vibration, I hoped to create a moment in which our existences briefly resonate and connect.",
         "align": "left",
         "_block": "text"
-      },
-      {
-        "_block": "photo"
       },
       {
         "_block": "photo"
