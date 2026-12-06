@@ -105,19 +105,25 @@
     "group": "works",
     "folder_ko": "연루의 생태계",
     "folder_en": "Ecology of Entanglement",
+    "year": "2026",
     "hidden": false,
     "content": [
       {
+        "title": "난지 미술창작 오픈스튜디오",
+        "note": "Nanji Residency SeMA open studio 2026",
+        "_block": "heading"
+      },
+      {
         "_block": "photo"
+      },
+      {
+        "_block": "photos"
       },
       {
         "text_ko": "‘눈이 없는 고양이, 소리’는 자신의 몸통을 벽과 사물에 가만히 밀착시키며 공간을 탐색한다.\n\n몸을 살며시 벽에 스치고 나아가다, 모서리에 다다르면 얼굴과 턱 사이를 부비며 자신의 냄새를 남긴다. 그리고 다시, 몸을 벽면에 가볍게 쓸며 앞으로 나아간다. ‘눈이 없는 고양이, 소리’는 마찰의 감각, 몸의 강도, 자신이 남긴 냄새의 흔적을 통해 공간을 이해한다. 함께 살아온 시간동안, 나는 종종 생각한다. 소리는 나를 공간으로 감각하고 있는 건 아닐까? 소리는 공간을 감각하듯이 몸의 사이사이의 틈에 스며들고 공간의 굴곡을 따라 흘러 들어간다.\n\n— ‘서로에게 공간이 된다는 것’ 노트 중",
         "text_en": "“Sori,” the blind cat, explores space by quietly pressing her body against walls and objects.\n\nShe glides along the surface, brushing her body softly against the wall, and when she reaches a corner, she rubs her face and jaw to leave her scent behind. Then, once again, she gently sweeps her body along the wall and moves forward.\n\n“Sori” understands space through the sensation of friction, the strength of her body, and the traces of scent she leaves as she moves. In the time we have lived together, I often find myself wondering: Is Sori sensing me as part of the space?",
         "align": "left",
         "_block": "text"
-      },
-      {
-        "_block": "photo"
       }
     ]
   },
