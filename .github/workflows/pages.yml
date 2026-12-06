@@ -2,6 +2,7 @@ name: Deploy archive109
 on:
   push:
     branches: [main]
+    - 'archive109-site/images/**'
   workflow_dispatch:
 permissions:
   contents: read
