@@ -327,6 +327,11 @@
     "hidden": false,
     "content": [
       {
+        "image": "/images/스크린샷 2025-12-16 19.41.40.png",
+        "caption": "flag 거리의 도구, 천, 목재, 신발, 모자, 마스크, 라바콘, 가변크기, 2018",
+        "_block": "photo"
+      },
+      {
         "image": "/images/스크린샷 2025-12-16 19.35.49.png",
         "caption": "flag 거리의 도구, 천, 목재, 신발, 모자, 마스크, 라바콘, 가변크기, 2018",
         "_block": "photo"
@@ -337,8 +342,7 @@
         "_block": "photo"
       },
       {
-        "image": "/images/스크린샷 2025-12-16 19.41.40.png",
-        "caption": "flag 거리의 도구, 천, 목재, 신발, 모자, 마스크, 라바콘, 가변크기, 2018",
+        "image": "/images/IMG_2501.jpg",
         "_block": "photo"
       },
       {
@@ -354,10 +358,9 @@
         "_block": "photos"
       },
       {
-        "image_1": "/images/DSC01215.jpg",
-        "caption_1": "flag  거리의 도구 모자, 마스크에 자수 가변크기 2018",
-        "image_2": "/images/DSC01217.jpg",
-        "_block": "photos"
+        "image": "/images/IMG_2483.jpg",
+        "caption": "flag  거리의 도구 모자, 마스크에 자수 가변크기 2018",
+        "_block": "photo"
       },
       {
         "image_1": "/images/DSC01258.jpg",
@@ -374,7 +377,26 @@
     "group": "works",
     "folder_ko": "flag",
     "year": "2018",
-    "hidden": false
+    "hidden": false,
+    "content": [
+      {
+        "image": "/images/DSC01255.jpg",
+        "caption": "거리 위의 사람들 148x210mm 50여개 가변설치 돈의문박물관  2018",
+        "_block": "photo"
+      },
+      {
+        "image": "/images/DSC01252.jpg",
+        "_block": "photo"
+      },
+      {
+        "image": "/images/DSC01251.jpg",
+        "_block": "photo"
+      },
+      {
+        "image": "/images/DSC01256.jpg",
+        "_block": "photo"
+      }
+    ]
   },
   {
     "title_ko": "집, 방, 세입자",
