@@ -318,8 +318,8 @@
     ]
   },
   {
-    "title_ko": "flag_instllation",
-    "id": "flag",
+    "title_ko": "flag 설치",
+    "id": "flag-instllation",
     "group": "works",
     "folder_ko": "flag",
     "year": "2018",
@@ -347,7 +347,7 @@
     ]
   },
   {
-    "title_ko": "flag_drawing",
+    "title_ko": "flag 드로잉",
     "id": "flag-drawing",
     "group": "works",
     "folder_ko": "flag",
