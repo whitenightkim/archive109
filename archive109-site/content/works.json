@@ -471,6 +471,11 @@
         "_block": "text"
       },
       {
+        "title": "트랜스젠더 가시화의 날 TDoV ",
+        "note": "(Transgender Day of Visibility)",
+        "_block": "heading"
+      },
+      {
         "image": "/images/b4버전_저.jpg",
         "caption": "트랜스젠더는 어디에나 있어요. Transgender People Are Everywhere, 2024",
         "_block": "photo"
@@ -497,6 +502,10 @@
         "_block": "text"
       },
       {
+        "title": "새, 사람 함께 날자 Birds and People, Flying Together, 2025",
+        "_block": "heading"
+      },
+      {
         "image_1": "/images/무제-9-01.png",
         "caption_1": "새, 사람 함께 날자 Birds and People, Flying Together, 2025",
         "image_2": "/images/무제-9-02.png",
@@ -509,9 +518,28 @@
         "_block": "text"
       },
       {
-        "title": "트랜스젠더 가시화의 날 TDoV ",
-        "note": "(Transgender Day of Visibility)",
+        "title": "고공에 있는, 있었던 사람들 Those who are, or once were, high above the ground 2025",
         "_block": "heading"
+      },
+      {
+        "image_1": "/images/순정_1_저.jpg",
+        "caption_1": "한화오션본사 앞 cctv철탑 위에 거통고 김형수 지회장",
+        "image_2": "/images/무제-2-02_저.jpg",
+        "caption_2": "세종호텔 앞 지하차도 구조물 위에 고진수 지부장",
+        "_block": "photos"
+      },
+      {
+        "image_1": "/images/무제-3_저.jpg",
+        "caption_1": "한국옵티칼하이테크 공장 옥상 위에 박정혜 부지부장, 소현숙 조직2부장",
+        "image_2": "/images/무제-2_대지-_저.jpg",
+        "caption_2": "혜화동성당 철탑 위에 박초현, 민푸름, 이학인 활동가 ",
+        "_block": "photos"
+      },
+      {
+        "text_ko": "고공에 있는, 있었던 사람들\n\n언제부턴가 비가 오면 고공에 있는 사람들이 떠올랐다. 비는 어떻게 피하고 있나 춥지는 않나. 고공 위에 시간은 어떻게 흐를까. 세상이 달라질 것처럼 미디어에서 떠들어대도 고공에 있는 사람들, 길 위에 있는 사람들을 비추진 않는 것 같다. 내가 대단한 걸 할 순 없지만 잊지 않고 기억하는 일을 할 수 있을 것 같아 한장씩 그려보았다.",
+        "text_en": "Those Who Are, or Once Were, High Above the Ground\n\nAt some point, rain began to make me think of those who were high above the ground. How were they keeping out of the rain? Were they cold? How does time move in such a place?\n\nEven when the media clamors as though the world is about to change, it rarely seems to turn its gaze toward those still high above the ground, or those still out on the road. I cannot do anything grand, but I thought I could at least remember them, and keep them from being forgotten. So I drew them, one by one.",
+        "align": "left",
+        "_block": "text"
       }
     ]
   },
