@@ -75,6 +75,8 @@ body.on-page #bg, body.on-page .side{display:none}
 .page .pair{display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:36px; align-items:start}
 .page .pair figure{margin:0}
 .page .video{position:relative; width:100%; aspect-ratio:16/9; background:#eee}
+.page .audio{width:100%; height:166px; border:0; display:block}
+.page .audio.set{height:420px}
 .page .video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
 .page figcaption{margin-top:8px; font-size:12px; line-height:1.5; opacity:.75}
 .page .text{margin-top:40px; max-width:680px; font-size:15px; line-height:1.85}
@@ -88,6 +90,8 @@ body.on-page #bg, body.on-page .side{display:none}
 /* ===== 모바일 ===== */
 @media (max-width:900px){
   :root{ --rule-x: 18px; }
+  /* 모바일: 파란 세로선을 오른쪽으로 */
+  .rule{left:auto; right:var(--rule-x)}
   .brand{font-size:22px}
   .menu{margin-top:34px}
   .box{font-size:16px; padding:8px 12px 9px; max-width:calc(100vw - 40px)}
@@ -102,7 +106,7 @@ body.on-page #bg, body.on-page .side{display:none}
   .sub{margin:0 26px 4px 0; flex-direction:column; align-items:flex-end}   /* 세부 작업은 안쪽으로 들여쓰기 */
   .folder.open > .sub{display:flex}
   .sub .box{font-size:15px}
-  .page{margin-left:calc(var(--rule-x) + 18px); padding:28px 18px 72px 0}
+  .page{margin-left:18px; padding:28px calc(var(--rule-x) + 18px) 72px 0}
   .page .top{margin-bottom:40px}
   .page h1{font-size:22px}
   .page figure{margin-top:28px}
@@ -218,7 +222,15 @@ body.on-page #bg, body.on-page .side{display:none}
     return '';
   }
   function video(c){
-    const v = videoSrc(c.url); if(!v) return '';
+    const u = String(c.url||'').trim();
+    // 사운드클라우드: 곡이나 앨범(sets) 주소 → 플레이어
+    if(/^https?:\/\/(www\.|m\.)?soundcloud\.com\//i.test(u)){
+      const clean = u.split('?')[0].replace('//m.', '//');
+      const set = /\/sets\//.test(clean);
+      const sc = 'https://w.soundcloud.com/player/?url=' + encodeURIComponent(clean) + '&color=%230000ff&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=false';
+      return `<figure><iframe class="audio${set?' set':''}" src="${esc(sc)}" title="${esc(c.caption||'sound')}" loading="lazy" allow="autoplay"></iframe>${c.caption?`<figcaption>${esc(c.caption)}</figcaption>`:''}</figure>`;
+    }
+    const v = videoSrc(u); if(!v) return '';
     return `<figure><div class="video"><iframe src="${esc(v)}" title="${esc(c.caption||'video')}" loading="lazy" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe></div>${c.caption?`<figcaption>${esc(c.caption)}</figcaption>`:''}</figure>`;
   }
   // 내용 블록을 순서대로 그리기
