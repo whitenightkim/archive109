@@ -256,17 +256,19 @@
         "_block": "photo"
       },
       {
+        "image": "/images/스크린샷 2025-12-16 14.17.50.png",
         "caption": "싱잉노즈 Singing Nose, 벽면 목탄 드로잉, 다채널 사운드 설치, 오퍼센트, 2021",
         "_block": "photo"
+      },
+      {
+        "url": "https://youtu.be/713wP_Mp1q8?si=CyCkkY9o7iM-XqrN",
+        "_block": "video"
       },
       {
         "text_ko": "2020년부터 모아온 콧노래들을 9개의 시퀀스로 구성해, 전시장 곳곳에 사운드 사건들이 펼쳐지도록 했다.\n\n산책 중 스르르 흘러나온 콧노래, 새벽녘 무심코 뱉어낸 콧노래, 맛있는 음식을 먹으며 새어 나온 콧노래들이 다채널 스피커 설치를 통해 공간에 흩어지고 머문다. 관람객들은 공간에 그려진 콧노래의 그래픽 스코어를 따라가며, 어느 순간 피식 웃음을 짓거나 자신도 모르게 흥얼거리며 따라 부르기도 한다.\n\n전시장 너머 풍경을 바라보는 동안, 그들은 콧노래가 가진 미세한 진동과 울림을 감각한다. 전시장을 떠날 때에는, 이 콧노래의 흔적이 은은한 향처럼 몸에 묻어나 일상으로 함께 돌아간다.\n\n나는 콧노래 특유의 진동감을 표현하기 위해 목탄으로 공간 전체에 악보를 그렸고, 관람객들이 소리의 분자처럼 자연스럽게 각자의 자리를 잡을 수 있도록 공간을 구성했다. 누군가의 무심한 흥얼거림이 다른 사람에게 닿아 하나의 공유된 진동으로 이어질 때, 그 울림 속에서 서로의 존재가 잠시 맞닿고 연결되는 순간이 생기기를 바랐다.",
         "text_en": "Since 2020, I have collected humming and arranged them into nine sequences, allowing sonic events to unfold throughout the exhibition space. Hums that slipped out during a walk, those murmured absentmindedly at dawn, and the hums that emerged while enjoying a delicious meal drift and linger through a multi-channel speaker installation. Visitors follow the graphic score of humming drawn across the space—sometimes smiling to themselves, sometimes humming along almost without noticing.\n\nAs they look out at the landscape beyond the exhibition, they sense the subtle vibrations and resonances of the humming. When they leave, traces of these hums cling to them like a faint scent, accompanying them back into their daily lives.\n\nTo express the unique vibrational quality of humming, I drew a score in charcoal directly onto the space and designed the layout so that visitors could settle naturally—like molecules of sound—within it. When one person’s unintentional humming reaches another and turns into a shared vibration, I hoped to create a moment in which our existences briefly resonate and connect.",
         "align": "left",
         "_block": "text"
-      },
-      {
-        "_block": "photo"
       }
     ]
   },
