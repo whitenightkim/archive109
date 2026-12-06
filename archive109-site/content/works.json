@@ -555,8 +555,23 @@
     "hidden": false,
     "content": [
       {
-        "caption": "어라운드 마로니에",
+        "title": "어라운드 마로니에",
+        "note": "Around Marronnier 2023",
+        "_block": "heading"
+      },
+      {
+        "image": "/images/2025-04-21 22.54.19.jpg",
+        "caption": "어라운드 마로니에, 마로니에 공원 2023",
         "_block": "photo"
+      },
+      {
+        "image": "/images/스크린샷 2025-10-23 03.13.08.png",
+        "_block": "photo"
+      },
+      {
+        "image_1": "/images/2025-04-21 22.57.32.jpg",
+        "image_2": "/images/2025-04-21 23.03.21.jpg",
+        "_block": "photos"
       },
       {
         "title": "(아직 등장하지 않은) 등장인물 A character who has yet to appear 2022",
