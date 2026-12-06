@@ -114,9 +114,33 @@
         "_block": "heading"
       },
       {
+        "image": "/images/261106_난지_런타임_39_저.jpg",
+        "caption": "사진: 아인아 아카이브. 서울시립 난지미술창작스튜디오 제공",
         "_block": "photo"
       },
       {
+        "image_1": "/images/261106_난지_런타임_38_저.jpg",
+        "image_2": "/images/261107_난지_런타임_53_저.jpg",
+        "_block": "photos"
+      },
+      {
+        "title": "엉킴의 감각, 연루의 과정들 오픈스튜디오 ",
+        "note": "Entangled Sensibilities: The Processes of Being Involved open studio 2025",
+        "title_en": "포에버 갤러리 forever gallery",
+        "_block": "heading"
+      },
+      {
+        "image": "/images/포에버_1.jpg",
+        "_block": "photo"
+      },
+      {
+        "image_1": "/images/포에버_2.jpg",
+        "image_2": "/images/포에버_3.jpg",
+        "_block": "photos"
+      },
+      {
+        "image_1": "/images/포에버_4.jpg",
+        "image_2": "/images/포에버_5.jpg",
         "_block": "photos"
       },
       {
