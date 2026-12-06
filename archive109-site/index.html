@@ -79,6 +79,10 @@ body.on-page #bg, body.on-page .side{display:none}
 .page .audio.set{height:420px}
 .page .video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
 .page figcaption{margin-top:8px; font-size:12px; line-height:1.5; opacity:.75}
+.page .flow > .head{margin:64px 0 0; max-width:680px; font-size:18px; line-height:1.5; font-weight:400}
+.page .head b{font-weight:600}
+.page .head .en{display:block; font-size:14px; opacity:.75; margin-top:2px}
+.page .flow > .head + figure, .page .flow > .head + .pair, .page .flow > .head + .text{margin-top:18px}
 .page .text{margin-top:40px; max-width:680px; font-size:15px; line-height:1.85}
 .page .text p{margin:0 0 1em}
 .page .text.en{margin-top:28px; font-size:14px; line-height:1.75; opacity:.8}
@@ -244,6 +248,10 @@ body.on-page #bg, body.on-page .side{display:none}
         return a && b ? `<div class="pair">${a}${b}</div>` : (a || b);
       }
       if(t === 'video') return video(c);
+      if(t === 'heading'){
+        if(!c.title && !c.note) return '';
+        return `<h2 class="head">${c.title?`<b>${esc(c.title)}</b>`:''}${c.title&&c.note?' ':''}${c.note?esc(c.note):''}${c.title_en?`<span class="en">${esc(c.title_en)}</span>`:''}</h2>`;
+      }
       if(t === 'text'){
         const al = c.align === 'right' ? ' right' : '';
         return (c.text_ko ? `<div class="text ko${al}" lang="ko">${paras(c.text_ko)}</div>` : '')
