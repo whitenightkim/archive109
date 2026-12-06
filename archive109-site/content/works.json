@@ -484,6 +484,29 @@
         "text_en": "March 31 is Transgender Day of Visibility (TDoV). I imagined beings who exist in their own size and light, like the countless stars in the universe. We may not always notice them, but like the stars in the night sky, we are everywhere.",
         "align": "left",
         "_block": "text"
+      },
+      {
+        "image": "/images/배포용_저.jpg",
+        "caption": "트랜스젠더, 트랜스젠더, 우리는 어디든지 갈 수 있어. Transgender,Transgender, We can go anywhere 2026",
+        "_block": "photo"
+      },
+      {
+        "text_ko": "경계를 넘어, 파도를 타듯, 빛을 따라 세상을 가로지르는 트랜스젠더, 트랜스젠더, 우리는 어디든 갈 있어. ",
+        "text_en": "Crossing boundaries, riding waves, following light as they move across the world—transgender people, transgender people, we can go anywhere.",
+        "align": "left",
+        "_block": "text"
+      },
+      {
+        "image_1": "/images/무제-9-01.png",
+        "image_2": "/images/무제-9-02.png",
+        "caption_2": "새, 사람 함께 날자 Birds and People, Flying Together, 2025",
+        "_block": "photos"
+      },
+      {
+        "text_ko": "여기에 있어도, 저 멀리 먼 곳에 존재하는 이들과 연결될 수 있는 사람들이 있다. 새사람행진에 참여했던 많은 사람들이 그랬고, 팔레스타인의 해방을 외치는 사람들도 그랬고, 세종호텔 앞에 섰던 사람들, 구미옵티칼로 달려갔던 사람들, 서로의 투쟁을 자기 삶의 자리에서 감각해온 사람들도 그랬다.\n\n그리고 이 연결의 감각은 사람에게만 머무르지 않고, 저 멀리 뉴질랜드에서 10일여간 먹지도 자지도 못한 채 날아와 수라갯벌에 닿는 큰뒷부리도요새를 맞이하는 사람들에게로 이어진다. 자신의 삶의 자리에서 그 도착을 준비하고, 도요새의 삶이 곧 자신의 삶과 맞닿아 있음을 아는 사람들.",
+        "text_en": "There are people who, even while staying here, are able to feel connected to those who exist in faraway places. Many of those who joined the Sae Saram March were such people. So were those who called for the liberation of Palestine, those who stood before Sejong Hotel, those who rushed to Gumi Optical, and those who have come to sense one another’s struggles from where they stand in their own lives.\n\nAnd this sense of connection does not stop with people. It reaches those who await the bar-tailed godwits arriving at Sura Tidal Flat after flying for some ten days from distant New Zealand without food or sleep. From within the places of their own lives, they prepare for that arrival, knowing that the life of the godwit touches their own.",
+        "align": "left",
+        "_block": "text"
       }
     ]
   },
