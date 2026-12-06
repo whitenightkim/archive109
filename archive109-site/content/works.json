@@ -471,12 +471,6 @@
         "_block": "text"
       },
       {
-        "text_ko": "트랜스젠더 가시화의 날",
-        "text_en": "TDoV (Transgender Day of Visibility)",
-        "align": "left",
-        "_block": "text"
-      },
-      {
         "image": "/images/b4버전_저.jpg",
         "caption": "트랜스젠더는 어디에나 있어요. Transgender People Are Everywhere, 2024",
         "_block": "photo"
@@ -504,8 +498,8 @@
       },
       {
         "image_1": "/images/무제-9-01.png",
+        "caption_1": "새, 사람 함께 날자 Birds and People, Flying Together, 2025",
         "image_2": "/images/무제-9-02.png",
-        "caption_2": "새, 사람 함께 날자 Birds and People, Flying Together, 2025",
         "_block": "photos"
       },
       {
@@ -513,6 +507,11 @@
         "text_en": "There are people who, even while staying here, are able to feel connected to those who exist in faraway places. Many of those who joined the Sae Saram March were such people. So were those who called for the liberation of Palestine, those who stood before Sejong Hotel, those who rushed to Gumi Optical, and those who have come to sense one another’s struggles from where they stand in their own lives.\n\nAnd this sense of connection does not stop with people. It reaches those who await the bar-tailed godwits arriving at Sura Tidal Flat after flying for some ten days from distant New Zealand without food or sleep. From within the places of their own lives, they prepare for that arrival, knowing that the life of the godwit touches their own.",
         "align": "left",
         "_block": "text"
+      },
+      {
+        "title": "트랜스젠더 가시화의 날 TDoV ",
+        "note": "(Transgender Day of Visibility)",
+        "_block": "heading"
       }
     ]
   },
