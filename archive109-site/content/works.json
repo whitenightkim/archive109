@@ -347,6 +347,14 @@
     ]
   },
   {
+    "title_ko": "flag_drawing",
+    "id": "flag-drawing",
+    "group": "works",
+    "folder_ko": "flag",
+    "year": "2018",
+    "hidden": false
+  },
+  {
     "title_ko": "집, 방, 세입자",
     "title_en": "House, Room, Tenant",
     "id": "house-room-tenant",
@@ -678,13 +686,5 @@
         "_block": "text"
       }
     ]
-  },
-  {
-    "title_ko": "flag_drawing",
-    "id": "flag-drawing",
-    "group": "works",
-    "folder_ko": "flag",
-    "year": "2018",
-    "hidden": false
   }
 ]
