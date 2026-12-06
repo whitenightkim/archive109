@@ -99,8 +99,8 @@
     ]
   },
   {
-    "title_ko": "엉킴의 감각, 연루의 과정들 오픈스튜디오",
-    "title_en": "Entangled Sensibilities: The Processes of Being Involved — Open Studio",
+    "title_ko": "오픈스튜디오",
+    "title_en": "Open Studio",
     "id": "open-studio",
     "group": "works",
     "folder_ko": "연루의 생태계",
@@ -122,14 +122,14 @@
     ]
   },
   {
-    "title_ko": "전시 (제목 입력)",
+    "title_ko": "연루의 악보",
     "title_en": "Exhibition",
-    "id": "exhibition-2026",
+    "id": "a-score-of-entanglement",
     "group": "works",
     "folder_ko": "연루의 생태계",
     "folder_en": "Ecology of Entanglement",
     "year": "2026",
-    "hidden": true
+    "hidden": false
   },
   {
     "title_ko": "콧노래 산책",
@@ -366,6 +366,16 @@
     "hidden": false,
     "content": [
       {
+        "image": "/images/내지3.jpg",
+        "_block": "photo"
+      },
+      {
+        "image_1": "/images/내지6.jpg",
+        "image_2": "/images/2-3_1.jpg",
+        "_block": "photos"
+      },
+      {
+        "image": "/images/2-3_2.jpg",
         "caption": "집, 방, 세입자 House, Room, Tenant, 출판 Publication, 130 × 210 mm, 48p, 2015",
         "_block": "photo"
       },
