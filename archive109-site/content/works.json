@@ -238,6 +238,12 @@
         "_block": "photos"
       },
       {
+        "text_ko": "콧노래를 듣다 보면 소리가 흩어지거나 가볍게 떠다니는 것처럼 느껴지기도 하고, 별안간 하나의 덩어리처럼 느껴지기도 한다. 콧노래에서 느껴지는 이러한 감각들을 선과 기호로 옮기고, 자수 미싱을 이용해 깃발 위에 직접 수놓았다. 콧노래가 지닌 촉각적인 감각을 실의 질감으로 옮겨보고 싶었다.",
+        "text_en": "When I listen to humming, the sound sometimes seems to scatter or float lightly in the air, and at other times, it suddenly takes on the form of a solid mass. I translated these sensations into lines and symbols, embroidering them onto the flags myself using an embroidery machine. I wanted to convey the tactile qualities of humming through the texture of thread.",
+        "align": "left",
+        "_block": "text"
+      },
+      {
         "image": "/images/콧콧-(1).jpg",
         "_block": "photo"
       },
