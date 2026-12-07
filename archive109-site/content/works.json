@@ -252,8 +252,8 @@
         "_block": "photo"
       },
       {
-        "text_ko": "깃발 안에는 콧노래들이 녹음되어 있는 사운드 장치가 들어있다. 버튼을 누르면 다음 콧노래를 들을 수 있다. ",
-        "text_en": "Inside each flag, there is a sound device that plays recorded humming.\nPressing the button allows you to listen to the next hum.",
+        "text_ko": "깃발 안에는 콧노래가 녹음된 사운드 장치가 들어 있다. 하나의 깃발에는 4~5개의 콧노래가 담겨 있으며, 버튼을 누르면 다음 콧노래가 재생된다. 사람들은 서로의 깃발을 바꿔가며 다양한 콧노래를 들을 수 있다.",
+        "text_en": "Each flag contains a sound device with recordings of four to five hummed melodies. By pressing a button, listeners can move on to the next melody. They can also exchange flags with one another to listen to different melodies.",
         "align": "left",
         "_block": "text"
       }
